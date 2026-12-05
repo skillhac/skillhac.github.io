@@ -1,53 +1,54 @@
 1:"$Sreact.fragment"
-3:"/_next/static/chunks/28m9jpfg4n14n.js"
-4:I[42696,["$3"],"default"]
-5:I[90468,["$3"],"default"]
-6:I[50949,["$3"],"default"]
-7:I[39756,["$3"],"default"]
-8:I[37457,["$3"],"default"]
-9:I[22016,["$3"],""]
-f:I[47257,["$3"],"ClientPageRoot"]
-10:"/_next/static/chunks/1d5txo4ywa3h8.js"
-11:I[29861,["$3","$10"],"default"]
-14:I[97367,["$3"],"OutletBoundary"]
-15:"$Sreact.suspense"
-18:"ViewportBoundary"
-19:I[97367,["$3"],"$18"]
-1a:"MetadataBoundary"
-1b:I[97367,["$3"],"$1a"]
+3:"/_next/static/chunks/0pa9p2ga-xkz4.js"
+4:I[65199,["$3"],"default"]
+5:I[42696,["$3"],"default"]
+6:I[90468,["$3"],"default"]
+7:I[50949,["$3"],"default"]
+8:I[39756,["$3"],"default"]
+9:I[37457,["$3"],"default"]
+a:I[22016,["$3"],""]
+10:I[47257,["$3"],"ClientPageRoot"]
+11:"/_next/static/chunks/1d5txo4ywa3h8.js"
+12:I[29861,["$3","$11"],"default"]
+15:I[97367,["$3"],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[97367,["$3"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$3"],"$1b"]
 :HL["/_next/static/chunks/3uqc25yg3lkfo.css","style"]
 :HL["/_next/static/chunks/1sfawhn8khn5t.css","style"]
-2:T441,{"@context":"https://schema.org","@type":"Person","name":"Syam Kumar S S","alternateName":"Syam Kumar","description":"Indian para skydiver, International Book of Records entry holder and TEDx speaker. Born with spina bifida, survived 16 surgeries and a kidney transplant, and now preparing to fly a wingsuit from 41,000 ft on a prosthetic leg.","url":"https://skillhac.com","image":"https://skillhac.com/images/highlight-image.png","jobTitle":"Para Skydiver","nationality":"Indian","sameAs":["https://www.youtube.com/@skillhac","https://www.instagram.com/skillhac/","https://www.linkedin.com/in/syam-kumar-s-s-016279266","https://tedxkanke.com/events/anEraofAI.html","https://www.theweek.in/health/cover/2024/07/27/youngest-person-to-skydive-solo-with-a-prosthetic-leg-syamkumar-s-s.html","https://www.newindianexpress.com/cities/kochi/2025/Jan/17/skys-the-limit-2","https://www.onmanorama.com/lifestyle/health/2024/08/01/syam-kumar-sky-diving-record-physical-disabilities.html","https://www.mathrubhumi.com/lifestyle/features/shyam-kumar-inspiring-journey-disability-adventure-g50m5uiz"]}b:X
-e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$Lf",null,{"Component":"$11","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@12","$@13"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/1d5txo4ywa3h8.js","async":true}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$b"}}]]
-c:[["children",{"s":"learn","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":null,"s":"$b"},"c":"$Qe"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3uqc25yg3lkfo.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1sfawhn8khn5t.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/28m9jpfg4n14n.js","async":true}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","children":["$","body",null,{"className":"QKI-GW_variable g7a74G_variable _371pYa_variable","children":[["$","meta",null,{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta",null,{"httpEquiv":"Content-Security-Policy","content":"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; font-src 'self'; media-src 'self'; connect-src 'self' https://public.api.bsky.app https://formsubmit.co https://nominatim.openstreetmap.org https://photon.komoot.io; frame-src https://www.youtube.com https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[["$","main",null,{"style":{"minHeight":"80vh","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center","textAlign":"center","padding":"8rem 1.5rem 4rem","gap":"1rem"},"children":[["$","p",null,{"className":"hero-handwritten","style":{"fontSize":"clamp(3rem, 10vw, 6rem)","lineHeight":1},"children":"Lost in the sky"}],["$","p",null,{"style":{"maxWidth":"34rem"},"children":"This page drifted off course. The rest of the journey is still on track."}],["$","$L9",null,{"href":"/","className":"btn-fund","style":{"marginTop":"1rem"},"children":"Back to home"}]]}],[]]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Learn With Me | Syam Kumar S S"}],["$","meta","1",{"name":"description","content":"Learn skydiving, paragliding and adventure sports with Syam Kumar S S, a para skydiver and B licence skydiver from India."}],["$","link","2",{"rel":"canonical","href":"https://skillhac.com/learn/"}],["$","meta","3",{"property":"og:title","content":"Learn With Me | Syam Kumar S S"}],["$","meta","4",{"property":"og:description","content":"Learn skydiving, paragliding and adventure sports with Syam Kumar S S, a para skydiver and B licence skydiver from India."}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}],null]}],"$L2d"]}],"p":"$@2e","v":null,"s":"$b"}},"a":"$@2f","u":"$@30","b":"o7Ej7xCw_F61j5pGWWI4q"}
-31:I[27201,["$3"],"IconMark"]
-12:{}
-13:"$e:0:1:d:r:props:children:0:props:serverProvidedParams:params"
-16:null
-1c:["$","meta","5",{"property":"og:url","content":"https://skillhac.com/learn/"}]
-1d:["$","meta","6",{"property":"og:site_name","content":"Syam Kumar S S"}]
-1e:["$","meta","7",{"property":"og:image","content":"https://skillhac.com/images/highlight-image.png"}]
-1f:["$","meta","8",{"property":"og:image:width","content":"1200"}]
-20:["$","meta","9",{"property":"og:image:height","content":"1200"}]
-21:["$","meta","10",{"property":"og:image:alt","content":"Syam Kumar S S, a para skydiver from India"}]
-22:["$","meta","11",{"property":"og:type","content":"website"}]
-23:["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}]
-24:["$","meta","13",{"name":"twitter:title","content":"Learn With Me | Syam Kumar S S"}]
-25:["$","meta","14",{"name":"twitter:description","content":"Learn skydiving, paragliding and adventure sports with Syam Kumar S S, a para skydiver and B licence skydiver from India."}]
-26:["$","meta","15",{"name":"twitter:image","content":"https://skillhac.com/images/highlight-image.png"}]
-27:["$","link","16",{"rel":"icon","href":"/favicon-32.png","sizes":"32x32","type":"image/png"}]
-28:["$","link","17",{"rel":"icon","href":"/favicon-48.png","sizes":"48x48","type":"image/png"}]
-29:["$","link","18",{"rel":"icon","href":"/icon-192.png","sizes":"192x192","type":"image/png"}]
-2a:["$","link","19",{"rel":"icon","href":"/images/let-him-fly-logo.png","sizes":"256x256","type":"image/png"}]
-2b:["$","link","20",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180","type":"image/png"}]
-2c:["$","$L31","21",{}]
-2d:["$","meta",null,{"name":"next-size-adjust","content":""}]
-b:300
-30:true
-b:C
-2f:0
-d:"$undefined"
-a:"$undefined"
-2e:"$undefined"
-17:"$undefined"
+2:T441,{"@context":"https://schema.org","@type":"Person","name":"Syam Kumar S S","alternateName":"Syam Kumar","description":"Indian para skydiver, International Book of Records entry holder and TEDx speaker. Born with spina bifida, survived 16 surgeries and a kidney transplant, and now preparing to fly a wingsuit from 41,000 ft on a prosthetic leg.","url":"https://skillhac.com","image":"https://skillhac.com/images/highlight-image.png","jobTitle":"Para Skydiver","nationality":"Indian","sameAs":["https://www.youtube.com/@skillhac","https://www.instagram.com/skillhac/","https://www.linkedin.com/in/syam-kumar-s-s-016279266","https://tedxkanke.com/events/anEraofAI.html","https://www.theweek.in/health/cover/2024/07/27/youngest-person-to-skydive-solo-with-a-prosthetic-leg-syamkumar-s-s.html","https://www.newindianexpress.com/cities/kochi/2025/Jan/17/skys-the-limit-2","https://www.onmanorama.com/lifestyle/health/2024/08/01/syam-kumar-sky-diving-record-physical-disabilities.html","https://www.mathrubhumi.com/lifestyle/features/shyam-kumar-inspiring-journey-disability-adventure-g50m5uiz"]}c:X
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L10",null,{"Component":"$12","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@13","$@14"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/1d5txo4ywa3h8.js","async":true}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$c"}}]]
+d:[["children",{"s":"learn","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@e","v":null,"s":"$c"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3uqc25yg3lkfo.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1sfawhn8khn5t.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0pa9p2ga-xkz4.js","async":true}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","children":["$","body",null,{"className":"QKI-GW_variable g7a74G_variable _371pYa_variable","children":[["$","meta",null,{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta",null,{"httpEquiv":"Content-Security-Policy","content":"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; font-src 'self'; media-src 'self'; connect-src 'self' https://public.api.bsky.app https://formsubmit.co https://nominatim.openstreetmap.org https://photon.komoot.io; frame-src https://www.youtube.com https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[["$","main",null,{"style":{"minHeight":"80vh","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center","textAlign":"center","padding":"8rem 1.5rem 4rem","gap":"1rem"},"children":[["$","p",null,{"className":"hero-handwritten","style":{"fontSize":"clamp(3rem, 10vw, 6rem)","lineHeight":1},"children":"Lost in the sky"}],["$","p",null,{"style":{"maxWidth":"34rem"},"children":"This page drifted off course. The rest of the journey is still on track."}],["$","$La",null,{"href":"/","className":"btn-fund","style":{"marginTop":"1rem"},"children":"Back to home"}]]}],[]]}]]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Learn With Me | Syam Kumar S S"}],["$","meta","1",{"name":"description","content":"Learn skydiving, paragliding and adventure sports with Syam Kumar S S, a para skydiver and B licence skydiver from India."}],["$","link","2",{"rel":"canonical","href":"https://skillhac.com/learn/"}],["$","meta","3",{"property":"og:title","content":"Learn With Me | Syam Kumar S S"}],["$","meta","4",{"property":"og:description","content":"Learn skydiving, paragliding and adventure sports with Syam Kumar S S, a para skydiver and B licence skydiver from India."}],"$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],"$L2e"]}],"p":"$@2f","v":null,"s":"$c"}},"a":"$@30","u":"$@31","b":"po3_qdXXWMqxaAJ5sg0Wb"}
+32:I[27201,["$3"],"IconMark"]
+13:{}
+14:"$f:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+17:null
+1d:["$","meta","5",{"property":"og:url","content":"https://skillhac.com/learn/"}]
+1e:["$","meta","6",{"property":"og:site_name","content":"Syam Kumar S S"}]
+1f:["$","meta","7",{"property":"og:image","content":"https://skillhac.com/images/highlight-image.png"}]
+20:["$","meta","8",{"property":"og:image:width","content":"1200"}]
+21:["$","meta","9",{"property":"og:image:height","content":"1200"}]
+22:["$","meta","10",{"property":"og:image:alt","content":"Syam Kumar S S, a para skydiver from India"}]
+23:["$","meta","11",{"property":"og:type","content":"website"}]
+24:["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}]
+25:["$","meta","13",{"name":"twitter:title","content":"Learn With Me | Syam Kumar S S"}]
+26:["$","meta","14",{"name":"twitter:description","content":"Learn skydiving, paragliding and adventure sports with Syam Kumar S S, a para skydiver and B licence skydiver from India."}]
+27:["$","meta","15",{"name":"twitter:image","content":"https://skillhac.com/images/highlight-image.png"}]
+28:["$","link","16",{"rel":"icon","href":"/favicon-32.png","sizes":"32x32","type":"image/png"}]
+29:["$","link","17",{"rel":"icon","href":"/favicon-48.png","sizes":"48x48","type":"image/png"}]
+2a:["$","link","18",{"rel":"icon","href":"/icon-192.png","sizes":"192x192","type":"image/png"}]
+2b:["$","link","19",{"rel":"icon","href":"/images/let-him-fly-logo.png","sizes":"256x256","type":"image/png"}]
+2c:["$","link","20",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180","type":"image/png"}]
+2d:["$","$L32","21",{}]
+2e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+31:true
+c:C
+30:0
+e:"$undefined"
+b:"$undefined"
+2f:"$undefined"
+18:"$undefined"
