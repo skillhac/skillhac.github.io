@@ -7,4 +7,4 @@
 :HL["/_next/static/media/fad698c2163c944f-s.p.1hm-zq8v3w9bc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"learn","h":96,"c":"$Q2"}]]
-0:{"b":"NGorkU3MT7RJ2KRzlSmPI","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"EKgpuv0lO9vWtmyjXWE5e","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
