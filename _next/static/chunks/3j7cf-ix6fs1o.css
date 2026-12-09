@@ -6,3 +6,12 @@
 .float-cluster .cluster-home img { width: 34px; height: 34px; object-fit: contain; }
 
 @media (max-width: 700px) { .skydive-page .fmap-form { padding-right: calc(var(--cluster-w, 0px) + 12px); } }
+
+@media (max-width: 700px) {
+  .skydive-page .fmap .fmap-title, .skydive-page .fmap .fmap-sub, .skydive-page .fmap .fmap-note,
+  .skydive-page .fmap .fmap-small, .skydive-page .fmap .fmap-key, .skydive-page .fmap .fmap-modes,
+  .skydive-page .fmap .fmap-places, .skydive-page .fmap .fmap-form, .skydive-page .fmap .fmap-cards-title,
+  .skydive-page .fmap .fmap-more, .skydive-page .fmap .fmap-chosen, .skydive-page .fmap .fmap-msg {
+    padding-right: calc(var(--cluster-w, 0px) + 12px);
+  }
+}
