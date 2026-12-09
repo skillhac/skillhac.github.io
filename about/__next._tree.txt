@@ -5,4 +5,4 @@
 :HL["/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"about","h":64,"c":"$Q2"}]]
-0:{"b":"GQewpVq_GU6VZoWMsvOh2","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"4ybA1JZeiGRPQIfxXvCL0","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
