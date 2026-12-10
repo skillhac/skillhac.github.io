@@ -80,3 +80,9 @@ body > div:not(.about-page):not(.skydive-page):not(.roadmap-section) { padding-l
  .ladder-face{margin:0!important;padding:.6rem .75rem!important;overflow:visible!important;white-space:normal!important}
  .ladder-face *{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;word-break:normal!important}
 }
+
+/* skillhac 2026-12-11: on phones the floating cluster shrinks to a small corner button so it stops covering card text. */
+@media (max-width:760px){
+ .float-cluster{transform:scale(.6)!important;transform-origin:bottom left!important;left:2px!important;bottom:2px!important;gap:4px!important}
+ .float-cluster .btn-fund{font-size:11px!important;padding:6px 10px!important}
+}
