@@ -94,3 +94,8 @@ body > div:not(.about-page):not(.skydive-page):not(.roadmap-section) { padding-l
 
 /* skillhac 2026-12-11: the language globe sits level with the nav pill at the top of the page (nav 16..94, pill 36 tall, so top 37 centres it). */
 @media (min-width:761px){html:not(.cluster-on) .lang-pill:not(#zz){top:37px!important}}
+
+/* skillhac 2026-12-11: "Total in return" has no data to show, so it stops being an empty bordered box and becomes a plain section heading. */
+.partner-total:not(#zz){background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;max-width:none!important;margin:1.1rem 0 .2rem!important}
+.partner-total:not(#zz) .partner-total-btn{padding:0!important;align-items:flex-start!important;text-align:left!important;cursor:default!important}
+.partner-total:not(#zz) .partner-chip-title{font-weight:700}
