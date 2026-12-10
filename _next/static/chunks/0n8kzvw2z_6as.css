@@ -30,3 +30,5 @@
 /* fix-20261211-hero-fullbleed */
 .skydive-hero:not(#zz){margin-left:calc(-1 * clamp(16px,14vw,240px))!important;margin-right:calc(-1 * clamp(16px,14vw,240px))!important;width:auto!important;max-width:none!important}
 .skydive-hero-intro:not(#zz){max-width:min(1085px,calc(100vw - 4rem))!important;width:auto!important;margin-left:auto!important;margin-right:auto!important}
+
+@media (max-width:760px){.skydive-hero:not(#zz){margin-left:-16px!important;margin-right:-16px!important}}
