@@ -54,3 +54,14 @@
 body > div:not(.about-page):not(.skydive-page):not(.roadmap-section) { padding-left: 0; padding-right: 0; }
 
 @media (min-width:701px){:root{--rail:clamp(16px,14vw,240px)!important}}
+
+/* skillhac 2026-12-11 (final): one page gutter at every desktop width. ID-level specificity so the old one-sided rail cannot win. */
+@media (min-width:701px){
+ body > section:not(#zz),body > footer:not(#zz),main:not(#zz){padding-left:clamp(16px,14vw,240px)!important;padding-right:clamp(16px,14vw,240px)!important}
+ .about-page:not(#zz),.skydive-page:not(#zz){padding-left:clamp(16px,14vw,240px)!important;padding-right:clamp(16px,14vw,240px)!important}
+ .about-page:not(#zz) section,.skydive-page:not(#zz) section{padding-left:0!important;padding-right:0!important}
+}
+@media (max-width:700px){
+ body > section:not(#zz),body > footer:not(#zz),main:not(#zz),.about-page:not(#zz),.skydive-page:not(#zz){padding-left:16px!important;padding-right:16px!important}
+ .about-page:not(#zz) section,.skydive-page:not(#zz) section{padding-left:0!important;padding-right:0!important}
+}
