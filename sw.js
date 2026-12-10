@@ -2,7 +2,7 @@
    Safe by design: pages are network-first (always fresh when online), hashed build files are
    cache-first, other same-site files are stale-while-revalidate. Videos, forms, other sites and
    non-GET requests are never touched. Bump VERSION to drop every old cache. */
-const VERSION = "v10-202612110040";
+const VERSION = "v11-202612110042";
 const PAGES = "pages-" + VERSION;
 const ASSETS = "assets-" + VERSION;
 const KEEP = [PAGES, ASSETS];
