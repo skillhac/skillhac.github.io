@@ -34,3 +34,9 @@
 .skydive-hero-intro:not(#zz){max-width:min(1085px,calc(100vw - 4rem))!important;width:auto!important;margin-left:auto!important;margin-right:auto!important}
 
 @media (max-width:760px){.skydive-hero:not(#zz){margin-left:-16px!important;margin-right:-16px!important}}
+
+/* fix-20261211-ladder-row-whole */
+@media (min-width:761px){
+.ladder-grid:has(.ladder-head-btn[aria-expanded="true"]){grid-template-columns:repeat(4,minmax(0,1fr))!important}
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"]){grid-column:1/-1!important;order:99!important}
+}
