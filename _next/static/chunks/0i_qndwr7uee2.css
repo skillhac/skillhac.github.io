@@ -86,3 +86,8 @@ body > div:not(.about-page):not(.skydive-page):not(.roadmap-section) { padding-l
  .float-cluster{transform:scale(.6)!important;transform-origin:bottom left!important;left:2px!important;bottom:2px!important;gap:4px!important}
  .float-cluster .btn-fund{font-size:11px!important;padding:6px 10px!important}
 }
+
+/* skillhac 2026-12-11: the updated estimate sits inside stage 1, on its own line, clearly labelled. */
+.ladder-face-new{flex:0 0 100%;display:inline-block;width:auto;margin:.15rem 0 0;padding:.15rem .45rem;background:#f5c400;color:#111;font-weight:800;font-size:.78rem;line-height:1.35;letter-spacing:.01em;border-radius:6px;text-transform:none}
+@media (max-width:760px){.ladder-face-new{font-size:.8rem}}
+.ladder-footnote{display:none!important}
