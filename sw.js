@@ -2,14 +2,14 @@
    Safe by design: pages are network-first (always fresh when online), hashed build files are
    cache-first, other same-site files are stale-while-revalidate. Videos, forms, other sites and
    non-GET requests are never touched. Bump VERSION to drop every old cache. */
-const VERSION = "v1-2026-12-05";
+const VERSION = "v2-2026-12-10";
 const PAGES = "pages-" + VERSION;
 const ASSETS = "assets-" + VERSION;
 const KEEP = [PAGES, ASSETS];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
-    caches.open(PAGES).then((c) => c.addAll(["/", "/learn/", "/journey/", "/gallery/", "/skydive/", "/news/", "/about/", "/speaking/"]).catch(() => {})).then(() => self.skipWaiting())
+    caches.open(PAGES).then((c) => c.addAll(["/", "/offline.html", "/learn/", "/journey/", "/gallery/", "/skydive/", "/news/", "/about/", "/speaking/"]).catch(() => {})).then(() => self.skipWaiting())
   );
 });
 
@@ -42,7 +42,7 @@ self.addEventListener("fetch", (e) => {
         if (res && res.ok) { const c = await caches.open(PAGES); c.put(req, res.clone()); limit(PAGES, 80); }
         return res;
       } catch (err) {
-        const hit = (await caches.match(req, { ignoreSearch: true })) || (await caches.match("/")) ;
+        const hit = (await caches.match(req, { ignoreSearch: true })) || (await caches.match("/offline.html")) || (await caches.match("/"));
         if (hit) return hit;
         return new Response("<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Offline</title><body style='font-family:sans-serif;text-align:center;padding:3rem'><h1>You are offline</h1><p>Reconnect and reload to see skillhac.com.</p>", { status: 503, headers: { "Content-Type": "text/html; charset=utf-8" } });
       }

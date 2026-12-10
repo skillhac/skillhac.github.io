@@ -1,13 +1,64 @@
 {
-  "name": "Syam Kumar S S",
-  "short_name": "Let Him Fly",
-  "description": "Para skydiver, International Book of Records entry holder and TEDx speaker, preparing to fly a wingsuit from 43,000 ft on a prosthetic leg.",
+  "name": "Skillhac",
+  "short_name": "Skillhac",
+  "id": "/",
+  "description": "Skydiving, paragliding and scuba diving, and Syam Kumar S S preparing to fly a wingsuit from 43,000 ft on a prosthetic leg.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
   "background_color": "#000000",
   "theme_color": "#FFD313",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "sports",
+    "travel",
+    "education"
+  ],
   "icons": [
-    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/home-wide.png",
+      "sizes": "1440x900",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Skillhac home page on a desktop screen"
+    },
+    {
+      "src": "/screenshots/home-narrow.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Skillhac home page on a phone"
+    }
   ]
 }
