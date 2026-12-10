@@ -5,3 +5,9 @@
 .about-page:not(#zz),.skydive-page:not(#zz){padding-top:40px!important}
 .skydive-hero:not(#zz),.fmap:not(#zz),.skydive-section:not(#zz){width:100%!important;max-width:100%!important;box-sizing:border-box!important}
 .skydive-hero-intro:not(#zz),.fmap-sub:not(#zz),.fmap-note:not(#zz),.skydive-text:not(#zz),.skydive-book-sub:not(#zz),.fund-desc:not(#zz){width:auto!important;max-width:min(760px,100%)!important;margin-left:auto!important;margin-right:auto!important;overflow-wrap:break-word!important;box-sizing:border-box!important}
+.fmap-wrap:not(#zz) .fmap-form,.fmap-wrap:not(#zz) .fmap-modes{max-width:760px!important;width:100%!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box!important}
+.fmap-wrap:not(#zz) .fmap-form{display:flex!important;flex-direction:column!important;align-items:center!important;gap:.6rem!important}
+.fmap-wrap:not(#zz) .fmap-form>input,.fmap-wrap:not(#zz) .fmap-form>select{width:min(420px,100%)!important;height:56px!important;min-height:56px!important;max-height:56px!important;flex:0 0 auto!important;box-sizing:border-box!important;padding:0 1rem!important;border-radius:999px!important}
+.fmap-wrap:not(#zz) .fmap-form>button{width:auto!important;height:auto!important;flex:0 0 auto!important;align-self:center!important}
+.fmap-wrap:not(#zz) .fmap-modes{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;gap:.5rem!important}
+.fmap-wrap:not(#zz) .fmap-mapbox{max-width:100%!important;margin-left:auto!important;margin-right:auto!important;min-height:420px!important}
