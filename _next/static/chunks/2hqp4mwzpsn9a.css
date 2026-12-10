@@ -65,3 +65,6 @@ body > div:not(.about-page):not(.skydive-page):not(.roadmap-section) { padding-l
  body > section:not(#zz),body > footer:not(#zz),main:not(#zz),.about-page:not(#zz),.skydive-page:not(#zz){padding-left:16px!important;padding-right:16px!important}
  .about-page:not(#zz) section,.skydive-page:not(#zz) section{padding-left:0!important;padding-right:0!important}
 }
+
+@media (min-width:701px){.news-section:not(#zz),.gallery-section:not(#zz){padding-left:clamp(16px,14vw,240px)!important;padding-right:clamp(16px,14vw,240px)!important}}
+@media (max-width:700px){.news-section:not(#zz),.gallery-section:not(#zz){padding-left:16px!important;padding-right:16px!important}}
