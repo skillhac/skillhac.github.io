@@ -22,3 +22,7 @@
 .social-strip .social-strip-icons a{grid-template-columns:52px 1fr 20px;column-gap:12px;min-height:34px}
 .social-strip .social-strip-icons a .ss-count{justify-self:stretch;text-align:right;white-space:nowrap}
 .social-strip .social-strip-icons a .ss-label{text-align:left}
+
+/* skillhac 2026-12-11: count typography matches its row; smaller sponsor-strip lead-in */
+.social-strip .social-strip-icons a .ss-count{font-size:.82rem;font-weight:700;line-height:1.6;font-variant-numeric:tabular-nums;letter-spacing:0;align-self:center;justify-self:stretch;text-align:right;white-space:nowrap;padding-right:1px}
+.sponsor-strip-section .sponsor-strip-title{font-size:.82rem;font-weight:600;line-height:1.5;letter-spacing:0;margin:0 0 12px}
