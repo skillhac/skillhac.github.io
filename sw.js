@@ -1,18 +1,15 @@
-/* skillhac.com service worker: retirement build.
+/* skillhac.com service worker: retirement build, second revision.
    The site needs no offline layer. The old cache-first worker kept serving stale
-   pages and stale build files to returning visitors. This worker's only job is to
-   delete every cache, unregister itself, and then stop existing.
-   It does not intercept fetches and it never reloads a page. */
+   pages and stale build files to returning visitors.
+   This worker never intercepts a fetch (no respondWith anywhere), so every request
+   goes straight to the network, and it unregisters itself on activate.
+   It deliberately does NOT delete caches from here: deleting a cache while an older
+   worker is still serving an open page is what makes a navigation fail hard.
+   The browser reclaims the orphaned caches on its own schedule. */
 self.addEventListener('install', function () { self.skipWaiting(); });
 
 self.addEventListener('activate', function (event) {
-  event.waitUntil((async function () {
-    try {
-      const keys = await caches.keys();
-      await Promise.all(keys.map(function (k) { return caches.delete(k); }));
-    } catch (e) {}
-    try { await self.registration.unregister(); } catch (e) {}
-  })());
+  event.waitUntil(self.registration.unregister().catch(function () {}));
 });
 
-self.addEventListener('fetch', function () { /* no offline layer, ever */ });
+self.addEventListener('fetch', function () { /* pass everything to the network */ });
