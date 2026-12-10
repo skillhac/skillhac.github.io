@@ -13,3 +13,18 @@
 .fmap-wrap:not(#zz) .fmap-form>button{width:auto!important;height:auto!important;flex:0 0 auto!important;align-self:center!important}
 .fmap-wrap:not(#zz) .fmap-modes{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;gap:.5rem!important}
 .fmap-wrap:not(#zz) .fmap-mapbox{max-width:100%!important;margin-left:auto!important;margin-right:auto!important;min-height:420px!important}
+
+/* fix-20261211-phone-detail */
+@media (max-width:760px){
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"]){display:grid!important;grid-template-columns:.95fr .95fr 1.5fr!important;gap:.5rem .7rem!important}
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"])>.ladder-card-head{grid-column:1/-1!important}
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"])>.ladder-face{display:contents!important}
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"])>.ladder-face>.ladder-face-cost{grid-column:1!important;grid-row:2!important}
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"])>.ladder-face>.ladder-face-when{grid-column:2!important;grid-row:2!important}
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"])>.ladder-body{display:contents!important}
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"])>.ladder-body>.ladder-intro{grid-column:3!important;grid-row:2!important}
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"])>.ladder-body>.ladder-more{grid-column:1/-1!important;grid-row:3!important;justify-self:start!important}
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"])>.ladder-body>.ladder-detail{grid-column:1/-1!important;grid-row:4!important;max-height:none!important;opacity:1!important;visibility:visible!important}
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"]) .ladder-face-cost,.ladder-card:has(.ladder-head-btn[aria-expanded="true"]) .ladder-face-when,.ladder-card:has(.ladder-head-btn[aria-expanded="true"]) .ladder-intro p{font-size:.8rem!important;line-height:1.4!important}
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"]) .ladder-intro p{margin:0!important}
+}
