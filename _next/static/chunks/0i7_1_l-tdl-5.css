@@ -52,3 +52,5 @@
   body > section, body > footer, main, .about-page, .skydive-page { padding-left: 16px !important; padding-right: 16px !important; }
 }
 body > div:not(.about-page):not(.skydive-page):not(.roadmap-section) { padding-left: 0; padding-right: 0; }
+
+@media (min-width:701px){:root{--rail:clamp(16px,14vw,240px)!important}}
