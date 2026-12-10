@@ -16,3 +16,9 @@
   .social-strip.open .social-strip-icons{position:static;opacity:1;visibility:visible;pointer-events:auto;transform:none;width:100%;min-width:0;border-radius:18px 18px 0 0;padding:10px 14px 16px;background:#0b0b0b;box-shadow:0 -8px 30px #00000059}
   .social-strip.open .social-strip-icons a{width:100%;min-width:0}
 }
+
+/* 2026-12-10 Squared-up rows: labels share one left edge, counts share one right edge,
+   icons flush right, equal row height and gaps. Order and marks unchanged. */
+.social-strip .social-strip-icons a{grid-template-columns:52px 1fr 20px;column-gap:12px;min-height:34px}
+.social-strip .social-strip-icons a .ss-count{justify-self:stretch;text-align:right;white-space:nowrap}
+.social-strip .social-strip-icons a .ss-label{text-align:left}
