@@ -29,3 +29,11 @@
 
 /* skillhac 2026-12-11: side spacing — the sponsor strip and the ladder share the same content edge as every other section */
 .sponsor-strip-section, .mission-intro { padding-left: 0 !important; padding-right: 0 !important; }
+
+/* skillhac 2026-12-11: one content grid for the home page */
+.partner-total { max-width: none !important; margin-left: 0 !important; margin-right: 0 !important; width: 100% !important; }
+.sponsor-strip-note { text-align: left !important; }
+.ladder-grid { width: 100% !important; max-width: none !important; grid-template-columns: repeat(5, minmax(0, 1fr)) !important; }
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"]) { grid-column: 1 / -1 !important; }
+.ladder-footnote { margin: 1.1rem 0 0; font-size: .9rem; line-height: 1.55; opacity: .8; text-align: left; max-width: none; }
+.supporters-grid[style*="520px"] { grid-template-columns: minmax(0, 1fr) !important; justify-content: stretch !important; }
