@@ -68,3 +68,15 @@ body > div:not(.about-page):not(.skydive-page):not(.roadmap-section) { padding-l
 
 @media (min-width:701px){.news-section:not(#zz),.gallery-section:not(#zz){padding-left:clamp(16px,14vw,240px)!important;padding-right:clamp(16px,14vw,240px)!important}}
 @media (max-width:700px){.news-section:not(#zz),.gallery-section:not(#zz){padding-left:16px!important;padding-right:16px!important}}
+
+/* skillhac 2026-12-11: mobile ladder. One card per row, number above the title, nothing clipped. Desktop untouched. */
+@media (max-width:760px){
+ .ladder-grid{grid-template-columns:1fr!important;margin-right:0!important;gap:1rem!important;width:100%!important}
+ .ladder-card{grid-column:1/-1!important;width:100%!important;min-width:0!important;overflow:visible!important}
+ .ladder-card-head{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:.35rem!important;flex-wrap:nowrap!important}
+ .ladder-card-head > *{min-width:0!important;max-width:100%!important}
+ .ladder-card-head .ladder-num,.ladder-num{font-size:1.9rem!important;line-height:1!important}
+ .ladder-card h3,.ladder-card .ladder-title{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;word-break:normal!important;overflow-wrap:break-word!important;hyphens:none!important}
+ .ladder-face{margin:0!important;padding:.6rem .75rem!important;overflow:visible!important;white-space:normal!important}
+ .ladder-face *{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;word-break:normal!important}
+}
