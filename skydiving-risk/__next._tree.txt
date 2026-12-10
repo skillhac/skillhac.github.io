@@ -1,8 +1,8 @@
 :HL["/_next/static/chunks/2p_n2c5o528vn.css","style"]
-:HL["/_next/static/chunks/0haj_lh233zrf.css","style"]
+:HL["/_next/static/chunks/2e6xezl45qavj.css","style"]
 :HL["/_next/static/media/9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"skydiving-risk","h":64,"c":"$Q2"}]]
-0:{"b":"d8p0H5_9LWAMShzR1VcQr","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"VnqZRcpsxV9G5bvKcP-nw","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
