@@ -2,7 +2,7 @@
    Safe by design: pages are network-first (always fresh when online), hashed build files are
    cache-first, other same-site files are stale-while-revalidate. Videos, forms, other sites and
    non-GET requests are never touched. Bump VERSION to drop every old cache. */
-const VERSION = "v2-2026-12-10";
+const VERSION = "v3-202612101504";
 const PAGES = "pages-" + VERSION;
 const ASSETS = "assets-" + VERSION;
 const KEEP = [PAGES, ASSETS];
@@ -38,7 +38,8 @@ self.addEventListener("fetch", (e) => {
   if (req.mode === "navigate") {
     e.respondWith((async () => {
       try {
-        const res = await Promise.race([fetch(req), timeout(6000)]);
+        // no-store: never let the browser's own 10-minute HTML cache hand back last deploy's page.
+        const res = await Promise.race([fetch(req, { cache: "no-store" }), timeout(6000)]);
         if (res && res.ok) { const c = await caches.open(PAGES); c.put(req, res.clone()); limit(PAGES, 80); }
         return res;
       } catch (err) {
