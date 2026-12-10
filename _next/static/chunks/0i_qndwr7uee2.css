@@ -94,3 +94,9 @@ body > div:not(.about-page):not(.skydive-page):not(.roadmap-section) { padding-l
 
 /* skillhac 2026-12-11: the language globe sits level with the nav pill at the top of the page (nav 16..94, pill 36 tall, so top 37 centres it). */
 @media (min-width:761px){html:not(.cluster-on) .lang-pill:not(#zz){top:37px!important}}
+
+/* fix-20261211-containment */
+.about-page:not(#zz)>main:not(#zz),.skydive-page:not(#zz)>main:not(#zz){padding-left:0!important;padding-right:0!important}
+.about-page:not(#zz),.skydive-page:not(#zz){padding-top:40px!important}
+.skydive-hero:not(#zz),.fmap:not(#zz),.skydive-section:not(#zz){width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+.skydive-hero-intro:not(#zz),.fmap-sub:not(#zz),.fmap-note:not(#zz),.skydive-text:not(#zz),.skydive-book-sub:not(#zz),.fund-desc:not(#zz){width:auto!important;max-width:min(760px,100%)!important;margin-left:auto!important;margin-right:auto!important;overflow-wrap:break-word!important;box-sizing:border-box!important}
