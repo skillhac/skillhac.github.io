@@ -37,3 +37,6 @@
 .ladder-card:has(.ladder-head-btn[aria-expanded="true"]) { grid-column: 1 / -1 !important; }
 .ladder-footnote { margin: 1.1rem 0 0; font-size: .9rem; line-height: 1.55; opacity: .8; text-align: left; max-width: none; }
 .supporters-grid[style*="520px"] { grid-template-columns: minmax(0, 1fr) !important; justify-content: stretch !important; }
+
+/* skillhac 2026-12-11: the estimate note starts on the section edge */
+.sponsor-strip-note { max-width: none !important; width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; text-align: left !important; }
