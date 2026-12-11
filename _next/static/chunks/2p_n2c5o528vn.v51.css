@@ -391,3 +391,8 @@ html.loader-gate .loader-overlay,html.loader-gate .loader-overlay *{animation-pl
 /* nothing of the page reads through the fixed bar, and the sport tabs start below it instead of peeking above at scroll zero */
 .nav-inner:not(#zz):not(#zz){background:rgba(10,10,10,.88)!important}
 .hub-tabs:not(#zz){margin-top:108px!important}
+
+/* no stray white edge on the bar: the 1px light border and the inset white highlights are gone, the drop shadow stays */
+.nav-inner:not(#zz):not(#zz){border-color:transparent!important;box-shadow:0 10px 30px rgba(0,0,0,.34)!important}
+/* more clear space between the bar and the sport tabs */
+.hub-tabs:not(#zz){margin-top:150px!important}
