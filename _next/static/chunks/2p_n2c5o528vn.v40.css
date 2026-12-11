@@ -339,3 +339,7 @@ nav.nav-inner > .lang-pill.in-nav{position:static!important;inset:auto!important
 
 /* narrow phones: free a few px inside the bar so the hamburger keeps a visible margin */
 @media (max-width:480px){.nav-inner:not(#zz){padding-left:6px!important;padding-right:16px!important}.nav-links:not(#zz){gap:0!important}}
+
+/* cross-page alignment: the hero row is a centred flex row with 20px gaps; the runtime nav on journey, skydive and speaking used a stretched grid, which placed the same items at different offsets. Use the hero's own row geometry there. */
+.nav-links:not(#zz):has(>.nav-grp-left){display:flex!important;grid-template-columns:none!important;justify-content:center!important;align-items:center!important;gap:20px!important;width:100%!important;padding-left:0!important;padding-right:0!important}
+.nav-links:not(#zz)>.nav-grp{display:flex!important;flex:0 0 auto!important;gap:20px!important;align-items:center!important;margin:0!important;padding:0!important;justify-content:flex-start!important}
