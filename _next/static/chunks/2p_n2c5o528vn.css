@@ -126,3 +126,12 @@
 .ladder-card.active .ladder-num{font-size:1.7rem!important}
 }
 
+
+/* fix-20261211-ladder-align */
+@media (min-width:1101px){
+.ladder-card-head:not(#zz){min-height:var(--ladder-head,0px)!important}
+}
+@media (max-width:700px){
+.mission-intro:not(#zz){padding-left:0!important;padding-right:0!important}
+}
+
