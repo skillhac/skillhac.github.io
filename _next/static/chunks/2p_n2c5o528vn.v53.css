@@ -402,3 +402,6 @@ html.loader-gate .loader-overlay,html.loader-gate .loader-overlay *{animation-pl
 /* gallery: the grid starts clear of the fixed bar and fills the page container with equal margins */
 .gallery-page-main:not(#zz):not(#zz){padding-top:120px!important}
 .gallery-grid-orderly:not(#zz):not(#zz){max-width:none!important;width:100%!important;padding-left:0!important;padding-right:0!important;margin-left:0!important;margin-right:0!important}
+
+/* gallery page: the three-column stack fills the page container instead of stopping 216px short on the right */
+.gallery-section:not(#zz) .gallery-stack{max-width:none!important;width:100%!important;margin-left:0!important;margin-right:0!important}
