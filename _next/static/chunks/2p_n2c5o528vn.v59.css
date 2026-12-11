@@ -438,3 +438,6 @@ html body{top:0!important;position:static!important}
 .nav-links:not(#zz) a{max-width:190px!important;overflow:hidden!important}
 .nav-links:not(#zz) .nav-hit{display:inline-block!important;max-width:100%!important}
 .nav-links:not(#zz) .btn-fund{max-width:190px!important}
+
+/* the sport hero starts at the very top edge, behind the bar and the tabs */
+.skydive-hero:not(#zz):not(#zz){margin-top:-228px!important;padding-top:228px!important}
