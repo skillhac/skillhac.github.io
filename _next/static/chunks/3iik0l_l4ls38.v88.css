@@ -701,3 +701,6 @@ html.nav-hidden .lang-pill,#navbar .lang-pill,#navbar .lang-pill.in-nav{opacity:
 
 /* Google's own gadget nodes (obfuscated VIpgJd classes, logo image, font wrappers) never show in the bar */
 #navbar [class*="VIpgJd"],#navbar [class*="goog"],#navbar [id*="goog"],#navbar img[src*="googlelogo"],#navbar a[href*="translate.google"],#navbar font{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important;width:0!important;height:0!important;overflow:hidden!important}
+
+/* Google translate's own attribution link and logo are removed page-wide, so nothing of theirs can sit in or over the bar */
+a[class*="VIpgJd"],img[src*="googlelogo"],a.goog-logo-link,#goog-gt-tt,.goog-te-balloon-frame,.goog-te-gadget-simple{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important;width:0!important;height:0!important;overflow:hidden!important}
