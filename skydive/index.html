@@ -20,7 +20,7 @@ function apply(nodes){var done=0,i=0;
  var keys=Object.keys(pending); if(!keys.length)return Promise.resolve(done);
  function chunk(a,n){var o=[];for(var i=0;i<a.length;i+=n)o.push(a.slice(i,i+n));return o}
  var groups=chunk(keys,20);
- return groups.reduce(function(p,g){return p.then(function(){
+ return Promise.all(groups.map(function(g){return (function(){
    var q=g.map(function(s){return "q="+encodeURIComponent(s)}).join("&");
    return fetch("https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl="+encodeURIComponent(L)+"&dt=t&"+q)
     .then(function(r){return r.json()}).then(function(j){
@@ -28,7 +28,7 @@ function apply(nodes){var done=0,i=0;
         if(e&&Array.isArray(e)){var t=e.map(function(p){return p&&p[0]||""}).join("");if(t)cache[s]=t;}});
       nodes.forEach(function(nd){var t=cache[nd.nodeValue]; if(t!==undefined&&nd.nodeValue!==t)nd.nodeValue=t;});
       try{localStorage.setItem(CKEY+L,JSON.stringify(cache))}catch(e){}
-    }).catch(function(){});})},Promise.resolve()).then(function(){return Object.keys(cache).length});
+    }).catch(function(){});})();})).then(function(){return Object.keys(cache).length});
 }
 function run(){var ns=collect(); if(!ns.length)return; apply(ns);}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run();
