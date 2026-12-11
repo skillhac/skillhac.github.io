@@ -666,3 +666,7 @@ html body{top:0!important;position:static!important}
 .nav-logo-item::before{content:"";position:absolute!important;left:50%!important;top:50%!important;width:150%!important;height:150%!important;transform:translate(-50%,-50%)!important;border-radius:50%!important;background:radial-gradient(circle,rgba(255,211,19,.60) 0%,rgba(255,211,19,.34) 38%,rgba(255,211,19,.12) 60%,rgba(255,211,19,0) 72%)!important;pointer-events:none!important;z-index:0!important}
 .nav-logo-item>*{position:relative!important;z-index:1!important}
 .nav-logo-badge,.nav-logo,.nav-logo-item{box-shadow:none!important;filter:none!important;animation:none!important}
+
+/* the bar stays dark and legible: any sweep or wash layer on the bar itself is removed */
+.nav-inner:not(#zz):not(#zz){background:rgba(12,12,12,.93)!important;background-image:none!important;filter:none!important;mix-blend-mode:normal!important}
+.nav-inner:not(#zz)::before,.nav-inner:not(#zz)::after{display:none!important;background:none!important;background-image:none!important;animation:none!important;opacity:0!important}
