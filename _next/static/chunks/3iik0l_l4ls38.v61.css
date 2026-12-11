@@ -558,3 +558,9 @@ html body{top:0!important;position:static!important}
 .nav-links:not(#zz) .nav-act{max-width:112px!important}
 /* one prose container width: 1200px, or the page minus 96px on narrow screens */
 .about-vision-intro:not(#zz):not(#zz),.timeline-content:not(#zz):not(#zz),.skydive-text:not(#zz):not(#zz),.terms-main:not(#zz):not(#zz),.privacy-main:not(#zz):not(#zz),.risk-main:not(#zz):not(#zz),.refund-main:not(#zz):not(#zz),main p:not(#zz):not(#zz):not(.fmap-note){max-width:min(1200px,calc(100% - 96px))!important;width:100%!important;margin-left:auto!important;margin-right:auto!important}
+
+/* the travelling text is an inner span, so the button box itself never moves */
+.nav-links:not(#zz) .marq-in{display:inline-block!important;white-space:nowrap!important}
+.nav-links:not(#zz) .marq-in.marq-in-anim{animation-name:navMarqLTR;animation-duration:var(--mt,8s);animation-timing-function:linear;animation-iteration-count:infinite;animation-direction:alternate;animation-fill-mode:both}
+.nav-hit.marq{animation-name:navMarqRTL!important}
+.nav-links:not(#zz) .btn-fund.marq{animation-name:none!important}
