@@ -365,3 +365,30 @@ nav.nav-inner > .lang-pill.in-nav{position:static!important;inset:auto!important
 
 /* fix-20261211-float-clear-of-text */
 .float-cluster.float-away:not(#zz),.social-strip.float-away:not(#zz),.fuel-tip.float-away:not(#zz){opacity:0!important;pointer-events:none!important;transform:translateY(-6px)!important;transition:opacity .18s ease,transform .18s ease!important}
+
+.skydive-hero{overflow:visible!important}
+.skydive-hero-bg{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;border-radius:0!important}
+.fmap-mapbox,.fmap-map{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;border-radius:0!important}
+
+.skydive-hero-bg{position:absolute!important;left:calc(50% - 50vw)!important;right:auto!important;width:100vw!important;max-width:100vw!important;top:0!important;bottom:0!important;border-radius:0!important}
+.fmap-map{height:420px!important;min-height:0!important;max-height:420px!important}
+@media (max-width:700px){.fmap-map{height:300px!important;max-height:300px!important}}
+
+.skydive-hero-bg{position:absolute!important;left:calc(50% - 50vw)!important;right:calc(50% - 50vw)!important;width:auto!important;max-width:none!important;top:0!important;bottom:0!important;border-radius:0!important}
+
+.footer-new-wrap{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important}
+.featured-video-wrap{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;border-radius:0!important}
+.skydive-book-section{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important}
+
+.skydive-hero-bg:not(#zz){position:absolute!important;left:calc(50% - 50vw)!important;right:auto!important;width:100vw!important;max-width:100vw!important;top:0!important;bottom:0!important;margin:0!important;border-radius:0!important}
+.skydive-book-section:not(#zz){width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important}
+
+.skydive-hero:not(#zz){width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;overflow:visible!important}
+.skydive-hero-bg:not(#zz){left:0!important;right:0!important;width:100%!important;max-width:100%!important;margin:0!important}
+
+/* full-bleed bands (final) */
+.skydive-hero-bg:not(#zz){position:absolute!important;left:calc(50% - 50vw)!important;right:auto!important;width:100vw!important;max-width:100vw!important;top:0!important;bottom:0!important;margin:0!important;border-radius:0!important}
+.skydive-hero:not(#zz){overflow:visible!important}
+.skydive-book-section:not(#zz){width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important}
+
+.partner-total-btn:not(#zz){width:fit-content!important;max-width:fit-content!important;margin-left:auto!important;margin-right:auto!important;padding-left:1.4rem!important;padding-right:1.4rem!important}
