@@ -355,3 +355,6 @@ nav.nav-inner > .lang-pill.in-nav{position:static!important;inset:auto!important
 @media (max-width:900px){.nav-links:not(#zz):not(#zz):has(>.nav-grp-left){gap:4px!important}.nav-links:not(#zz):not(#zz)>.nav-grp{gap:4px!important}}
 @media (max-width:820px){.nav-links:not(#zz):not(#zz):has(>.nav-grp-left){gap:3px!important}.nav-links:not(#zz):not(#zz)>.nav-grp{gap:3px!important}}
 @media (max-width:480px){.nav-links:not(#zz):not(#zz):has(>.nav-grp-left){gap:0!important}.nav-links:not(#zz):not(#zz)>.nav-grp{gap:0!important}}
+
+/* the My Vision paragraph was on a broad full-width list, which put its right end under the floating mascot; hold it to the hero's text column, centred */
+.about-vision-intro:not(#zz):not(#zz):not(#zz){max-width:760px!important;width:100%!important;margin-left:auto!important;margin-right:auto!important}
