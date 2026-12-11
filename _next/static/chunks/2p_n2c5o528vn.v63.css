@@ -458,3 +458,9 @@ html body{top:0!important;position:static!important}
 .nav-hit.marq:not(#zz){text-overflow:clip!important;overflow:hidden!important}
 .nav-links:not(#zz) .nav-act{max-width:104px!important}
 .nav-links:not(#zz) .nav-pill-item:last-of-type a{max-width:104px!important}
+
+/* the runtime nav on journey, skydive and speaking wraps items in nav-grp; cap those boxes the same way so a long label travels inside instead of pushing the row out */
+.nav-links:not(#zz) .nav-grp{min-width:0!important}
+.nav-links:not(#zz) .nav-grp a{max-width:186px!important;overflow:hidden!important}
+.nav-links:not(#zz) .nav-grp .nav-hit{display:inline-block!important;max-width:100%!important}
+.nav-links:not(#zz) .nav-grp .nav-act{max-width:104px!important}
