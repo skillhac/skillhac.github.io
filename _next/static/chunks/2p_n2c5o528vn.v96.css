@@ -608,3 +608,7 @@ html.translated-ltr #navbar .nav-links .btn-fund,html.translated-rtl #navbar .na
 /* translated state: restore the original caps so the row fits and the pinned globe never overlaps a pill */
 html.translated-ltr #navbar .nav-links a.nav-act,html.translated-ltr #navbar .nav-links .btn-fund,html.translated-rtl #navbar .nav-links a.nav-act,html.translated-rtl #navbar .nav-links .btn-fund{max-width:110px!important;min-width:0!important;overflow:hidden!important;text-overflow:ellipsis!important;padding-left:10px!important;padding-right:10px!important}
 html.translated-ltr #navbar .nav-links .nav-hit,html.translated-rtl #navbar .nav-links .nav-hit{max-width:140px!important;overflow:hidden!important;text-overflow:ellipsis!important}
+
+/* translated labels and pills are set smaller so the whole row stays left of the pinned globe */
+html.translated-ltr #navbar .nav-links .nav-hit,html.translated-rtl #navbar .nav-links .nav-hit{font-size:13.5px!important}
+html.translated-ltr #navbar .nav-links .btn-fund,html.translated-ltr #navbar .nav-links a.nav-act,html.translated-rtl #navbar .nav-links .btn-fund,html.translated-rtl #navbar .nav-links a.nav-act{font-size:10.5px!important}
