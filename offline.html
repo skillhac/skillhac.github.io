@@ -81,7 +81,7 @@ setTimeout(function(){clearInterval(fast);setInterval(run,3000)},12000);
   function els(row){return [].slice.call(row.querySelectorAll('.nav-hit,.btn-fund,a.nav-act')).filter(function(e){return !e.closest('.lang-pill');});}
   function measure(bar,row,list){
     var br=bar.getBoundingClientRect();var lp=bar.querySelector('.lang-pill');
-    var lim=lp?lp.getBoundingClientRect().left-8:br.right-8;
+    var lim=br.right-76;
     var maxR=-1e9,minL=1e9;
     list.forEach(function(e){var r=e.getBoundingClientRect();if(r.width>0){if(r.right>maxR)maxR=r.right;if(r.left<minL)minL=r.left;}});
     return {maxR:maxR,minL:minL,lim:lim,left:br.left+8};
