@@ -22,8 +22,9 @@ function one(s){return fetch("https://translate.googleapis.com/translate_a/singl
    if(e&&Array.isArray(e)){var t=e.map(function(p){return (p&&p[0])||""}).join("");if(t){cache[s]=t;try{localStorage.setItem(CKEY+L,JSON.stringify(cache))}catch(x){}paint(collect());}}}).catch(function(){})}
  function pool(list,n){var i=0,out=[];function next(){if(i>=list.length)return Promise.resolve();var s=list[i++];return one(s).then(next)}for(var k=0;k<n;k++)out.push(next());return Promise.all(out)}
 var busy=false;
-function run(){if(busy)return;var ns=collect();paint(ns);
- var todo=ns.filter(function(nd){return cache[nd.nodeValue]===undefined});
+function rev(){var s={};for(var k in cache){var v=cache[k];if(v)s[v]=1}return s}
+function run(){if(busy)return;var ns=collect();paint(ns);var rv=rev();
+ var todo=ns.filter(function(nd){var v=nd.nodeValue;return cache[v]===undefined&&!rv[v]});
  if(!todo.length)return;
  var vp=[],rest=[];
  todo.forEach(function(nd){(inView(nd.parentElement)?vp:rest).push(nd.nodeValue)});
