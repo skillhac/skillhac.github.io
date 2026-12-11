@@ -559,3 +559,10 @@ html body{top:0!important;position:static!important}
 /* the bar stays dark and legible: any sweep or wash layer on the bar itself is removed */
 .nav-inner:not(#zz):not(#zz){background:rgba(12,12,12,.93)!important;background-image:none!important;filter:none!important;mix-blend-mode:normal!important}
 .nav-inner:not(#zz)::before,.nav-inner:not(#zz)::after{display:none!important;background:none!important;background-image:none!important;animation:none!important;opacity:0!important}
+
+/* logo glow: confined to the logo's own box, smooth two-beat pulse, never a wash over the bar */
+#navbar .nav-links>li.nav-logo-item:not(#zz){position:relative!important;left:auto!important;top:auto!important;transform:none!important}
+#navbar .nav-links>li.nav-logo-item:not(#zz)::before{content:""!important;position:absolute!important;left:50%!important;top:50%!important;right:auto!important;bottom:auto!important;width:84px!important;height:84px!important;min-width:0!important;max-width:84px!important;border-radius:50%!important;background:radial-gradient(circle,rgba(255,211,19,.55) 0%,rgba(255,211,19,.30) 38%,rgba(255,211,19,.13) 60%,rgba(255,211,19,.045) 78%,rgba(255,211,19,0) 100%)!important;pointer-events:none!important;z-index:0!important;animation:logoHeart 2.8s ease-in-out infinite!important;will-change:opacity,transform}
+#navbar .nav-links>li.nav-logo-item:not(#zz) img{position:relative!important;z-index:1!important}
+@keyframes logoHeart{0%{opacity:.5;transform:translate(-50%,-50%) scale(1)}12%{opacity:1;transform:translate(-50%,-50%) scale(1.1)}24%{opacity:.55;transform:translate(-50%,-50%) scale(1.02)}36%{opacity:.9;transform:translate(-50%,-50%) scale(1.07)}52%{opacity:.5;transform:translate(-50%,-50%) scale(1)}100%{opacity:.5;transform:translate(-50%,-50%) scale(1)}}
+@media (prefers-reduced-motion:reduce){#navbar .nav-links>li.nav-logo-item:not(#zz)::before{animation:none!important;opacity:.75!important}}
