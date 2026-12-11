@@ -447,3 +447,6 @@ nav.nav-inner > .lang-pill.in-nav{position:static!important;inset:auto!important
 
 /* match the hero's 13px inner margin on the three-column nav row */
 .nav-links:not(#zz):has(>.nav-grp-left){padding-right:19px!important}
+
+/* the three-column nav row now ends where the hero's row ends, 13px inside the bar's inner right edge */
+.nav-links:not(#zz):has(>.nav-grp-left){padding-right:22px!important}
