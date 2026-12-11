@@ -396,3 +396,9 @@ html.loader-gate .loader-overlay,html.loader-gate .loader-overlay *{animation-pl
 .nav-inner:not(#zz):not(#zz){border-color:transparent!important;box-shadow:0 10px 30px rgba(0,0,0,.34)!important}
 /* more clear space between the bar and the sport tabs */
 .hub-tabs:not(#zz){margin-top:150px!important}
+
+/* mascot back: he has said it may pass over photos and text */
+.cluster-home:not(#zz){display:flex!important}
+/* gallery: the grid starts clear of the fixed bar and fills the page container with equal margins */
+.gallery-page-main:not(#zz):not(#zz){padding-top:120px!important}
+.gallery-grid-orderly:not(#zz):not(#zz){max-width:none!important;width:100%!important;padding-left:0!important;padding-right:0!important;margin-left:0!important;margin-right:0!important}
