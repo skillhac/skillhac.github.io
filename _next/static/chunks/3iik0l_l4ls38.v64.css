@@ -575,3 +575,10 @@ html body{top:0!important;position:static!important}
 .nav-links:not(#zz) .nav-grp a{max-width:186px!important;overflow:hidden!important}
 .nav-links:not(#zz) .nav-grp .nav-hit{display:inline-block!important;max-width:100%!important}
 .nav-links:not(#zz) .nav-grp .nav-act{max-width:104px!important}
+
+/* the language control flows inside the bar instead of being absolutely placed out of it */
+.nav-inner .lang-pill:not(#zz){position:static!important;top:auto!important;right:auto!important;left:auto!important;transform:none!important;flex:0 0 auto!important}
+.nav-links:not(#zz) .nav-lang-item{flex:0 0 auto!important}
+/* item boxes take a cap the row sets for itself; 186px is the English maximum */
+.nav-links:not(#zz) a{max-width:var(--cap,186px)!important}
+.nav-links:not(#zz) .nav-act{max-width:min(var(--cap,104px),104px)!important}
