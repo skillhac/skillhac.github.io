@@ -681,3 +681,11 @@ html body{top:0!important;position:static!important}
 /* Google's translate gadget never renders inside or over the bar */
 #navbar #google_translate_element,#navbar .skiptranslate,#navbar .goog-te-gadget,#navbar .goog-te-gadget *,#navbar .goog-logo-link,#navbar .goog-te-gadget-icon{display:none!important;visibility:hidden!important;opacity:0!important;width:0!important;height:0!important;min-width:0!important;max-width:0!important;overflow:hidden!important;position:absolute!important;left:-9999px!important;top:auto!important;right:auto!important;pointer-events:none!important}
 body>.skiptranslate,.goog-te-banner-frame,#goog-gt-tt,.goog-te-balloon-frame,.goog-te-spinner-pos{display:none!important;visibility:hidden!important}
+
+/* globe stays visible in the bar at every scroll position, including the very top */
+html.nav-hidden .lang-pill,#navbar .lang-pill,#navbar .lang-pill.in-nav{opacity:1!important;visibility:visible!important;pointer-events:auto!important}
+
+/* nav labels and pills take the width of their text: nothing is clipped, nothing ellipsised */
+#navbar .nav-links .nav-hit:not(#zz),#navbar .nav-links .btn-fund:not(#zz){max-width:none!important;width:auto!important;text-overflow:clip!important;overflow:visible!important}
+#navbar .nav-links .nav-pill-item:not(#zz),#navbar .nav-links>li:not(#zz){max-width:none!important}
+#navbar .nav-links .nav-pill-item a.nav-act:not(#zz){max-width:none!important;width:auto!important;padding-left:14px!important;padding-right:14px!important;white-space:nowrap!important;text-overflow:clip!important;overflow:visible!important}
