@@ -484,3 +484,6 @@ html body{top:0!important;position:static!important}
 /* no text moves anywhere: the nav label is scaled to fit its fixed box instead */
 .nav-hit.marq,.nav-links .btn-fund.marq,.marq-in,.marq-in-anim{animation:none!important;transform:none!important}
 .nav-links:not(#zz) .nav-hit{white-space:nowrap!important;display:inline-block!important;max-width:100%!important}
+
+/* My Vision sits on the same shared container as the other pages and its lines start on one edge */
+.about-vision-intro:not(#zz):not(#zz):not(#zz){max-width:min(1200px,calc(100% - 96px))!important;width:100%!important;margin-left:auto!important;margin-right:auto!important;text-align:left!important}
