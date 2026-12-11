@@ -495,3 +495,6 @@ section[id], main section, .fmap, .roadmap-section, .home-vision-section, .galle
 
 /* the floating mascot button sat over the page text; the pair itself stays */
 .cluster-home:not(#zz){display:none!important}
+
+/* the loader is a preload gate: its animations hold while the hero assets are still coming, then resume */
+html.loader-gate .loader-overlay,html.loader-gate .loader-overlay *{animation-play-state:paused!important}
