@@ -480,3 +480,7 @@ html body{top:0!important;position:static!important}
 .nav-inner a[href*=buymeacoffee]:not(#zz){box-shadow:none!important;animation:none!important;filter:none!important;text-shadow:none!important}
 .nav-inner a[href*=buymeacoffee]:not(#zz):hover{box-shadow:none!important}
 .nav-inner a[href*=buymeacoffee]:not(#zz)::before,.nav-inner a[href*=buymeacoffee]:not(#zz)::after{display:none!important;box-shadow:none!important;background:none!important}
+
+/* no text moves anywhere: the nav label is scaled to fit its fixed box instead */
+.nav-hit.marq,.nav-links .btn-fund.marq,.marq-in,.marq-in-anim{animation:none!important;transform:none!important}
+.nav-links:not(#zz) .nav-hit{white-space:nowrap!important;display:inline-block!important;max-width:100%!important}
