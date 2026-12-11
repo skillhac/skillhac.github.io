@@ -543,3 +543,7 @@ html body{top:0!important;position:static!important}
 .nav-links:not(#zz),.nav-links:not(#zz)>*,.nav-links:not(#zz) .nav-grp,.nav-links:not(#zz) .nav-half-left,.nav-links:not(#zz) .nav-half-right{flex-wrap:nowrap!important}
 .nav-links:not(#zz){grid-auto-flow:column!important}
 .nav-links:not(#zz) .nav-lang-item,.nav-links:not(#zz) .lang-pill{flex:0 0 auto!important;white-space:nowrap!important}
+
+/* the sport tabs sit above the hero image instead of behind it */
+.hub-tabs:not(#zz){position:relative!important;z-index:6!important;display:flex!important;justify-content:center!important;gap:16px!important}
+.skydive-hero:not(#zz){z-index:1!important}
