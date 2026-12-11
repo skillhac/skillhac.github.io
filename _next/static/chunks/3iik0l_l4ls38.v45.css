@@ -473,3 +473,7 @@ nav.nav-inner > .lang-pill.in-nav{position:static!important;inset:auto!important
 /* the map panel and the leaflet canvas inside it were both forced to 100vw, so the artwork spilled out of the panel and ran to the page edges; put the panel back in the column at its own 1296/420 ratio and the canvas inside the panel */
 .fmap-mapbox:not(#zz):not(#zz){position:relative!important;width:min(1080px,100%)!important;max-width:100%!important;height:auto!important;aspect-ratio:1296/420!important;margin-left:auto!important;margin-right:auto!important;overflow:hidden!important;border-radius:var(--radius-card-lg)!important}
 .fmap-map:not(#zz):not(#zz){position:absolute!important;inset:0!important;width:100%!important;max-width:100%!important;height:100%!important;margin:0!important;border-radius:inherit!important}
+
+/* enquiry section notes: one column, left aligned, the same 700px measure as the form, instead of a narrow half-width block plus a wide centred credit */
+.skydive-form:not(#zz)>p{grid-column:1/-1!important;width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important;text-align:left!important}
+.fmap-note:not(#zz),.fmap-credit:not(#zz){max-width:700px!important;width:100%!important;margin-left:auto!important;margin-right:auto!important;text-align:left!important}
