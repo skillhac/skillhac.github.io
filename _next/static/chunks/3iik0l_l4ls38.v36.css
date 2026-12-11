@@ -444,3 +444,6 @@ nav.nav-inner > .lang-pill.in-nav{position:static!important;inset:auto!important
 
 /* the three-column nav row on journey, skydive and speaking let its right group run to the bar's inner edge; hold it back by the same margin the hero's last item keeps */
 .nav-links:not(#zz):has(>.nav-grp-left){padding-right:12px!important}
+
+/* match the hero's 13px inner margin on the three-column nav row */
+.nav-links:not(#zz):has(>.nav-grp-left){padding-right:19px!important}
