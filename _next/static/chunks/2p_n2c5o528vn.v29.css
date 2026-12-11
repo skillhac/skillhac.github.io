@@ -317,3 +317,6 @@ nav.nav-inner > .lang-pill.in-nav{position:static!important;inset:auto!important
 .nav-inner:not(#zz){padding-left:6px!important;padding-right:6px!important}
 .nav-links:not(#zz){gap:5px!important}
 }
+
+/* gallery: bleed the three-column stack to the same edges as the wide rows; even column gutter, aspect ratios untouched */
+.gallery-stack:not(#zz){margin-left:0!important;margin-right:0!important;padding-left:0!important;padding-right:0!important;width:100%!important;column-gap:8px!important}
