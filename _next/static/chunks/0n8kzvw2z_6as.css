@@ -80,3 +80,9 @@
 /* fix-20261211-finder-para */
 .fmap-wrap:not(#zz) .fmap-sub:not(#zz),.fmap-wrap:not(#zz) .fmap-note:not(#zz),.fmap:not(#zz) .fmap-sub:not(#zz),.fmap:not(#zz) .fmap-note:not(#zz){width:auto!important;max-width:min(var(--content-w,1104px),100%)!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box!important;overflow-wrap:break-word!important;padding-left:0!important;padding-right:0!important}
 .skydive-page:not(#zz) .fmap:not(#zz) h2:not(#zz){max-width:100%!important;box-sizing:border-box!important;overflow-wrap:break-word!important}
+
+/* fix-20261211-presponsor-align */
+.video-section:not(#zz){padding-left:5vw!important;padding-right:5vw!important}
+.about-page:not(#zz) .about-timeline-section:not(#zz){padding-left:5vw!important;padding-right:5vw!important}
+@media (min-width:761px){.ladder-grid:not(#zz){width:auto!important;margin-right:140px!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:1rem!important}
+.ladder-grid:not(#zz):has(.ladder-head-btn[aria-expanded="true"]){grid-template-columns:repeat(4,minmax(0,1fr))!important}}
