@@ -582,3 +582,8 @@ html.nav-hidden .lang-pill,#navbar .lang-pill,#navbar .lang-pill.in-nav{opacity:
 /* language globe keeps its round yellow pill */
 #navbar .nav-inner .lang-pill:not(#zz){width:52px!important;min-width:52px!important;max-width:52px!important;height:34px!important;flex:0 0 52px!important}
 #navbar .nav-inner .lang-pill .lang-label:not(#zz){width:36px!important;min-width:36px!important}
+
+/* the globe is pinned inside the right end of the bar, so no language can push it out */
+#navbar .nav-inner{position:relative!important}
+#navbar .nav-links{padding-right:66px!important;box-sizing:border-box!important;max-width:100%!important}
+#navbar .nav-inner .lang-pill:not(#zz){position:absolute!important;right:12px!important;top:50%!important;left:auto!important;bottom:auto!important;transform:translateY(-50%)!important;margin:0!important;z-index:5!important;flex:none!important}
