@@ -436,3 +436,7 @@ nav.nav-inner > .lang-pill.in-nav{position:static!important;inset:auto!important
 
 /* narrow phones: free a few px inside the bar so the hamburger keeps a visible margin */
 @media (max-width:480px){.nav-inner:not(#zz){padding-left:6px!important;padding-right:16px!important}.nav-links:not(#zz){gap:0!important}}
+
+/* every page that carries the nav shows the hero's pill size: page-level rules were enlarging these two controls on journey, skydive and speaking */
+.nav-inner:not(#zz) .btn-fund{font-size:.8rem!important;padding:.38rem .68rem!important}
+.nav-inner:not(#zz) .nav-hit{font-size:1.35rem!important;line-height:2.16rem!important}
