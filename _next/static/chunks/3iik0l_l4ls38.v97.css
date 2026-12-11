@@ -723,3 +723,7 @@ html.translated-ltr #navbar .nav-links .nav-hit,html.translated-rtl #navbar .nav
 /* translated labels and pills are set smaller so the whole row stays left of the pinned globe */
 html.translated-ltr #navbar .nav-links .nav-hit,html.translated-rtl #navbar .nav-links .nav-hit{font-size:13.5px!important}
 html.translated-ltr #navbar .nav-links .btn-fund,html.translated-ltr #navbar .nav-links a.nav-act,html.translated-rtl #navbar .nav-links .btn-fund,html.translated-rtl #navbar .nav-links a.nav-act{font-size:10.5px!important}
+
+/* translated rows tighten their gaps so the last pill clears the pinned globe */
+html.translated-ltr #navbar .nav-links,html.translated-rtl #navbar .nav-links{gap:8px!important}
+html.translated-ltr #navbar .nav-inner,html.translated-rtl #navbar .nav-inner{gap:8px!important}
