@@ -522,3 +522,14 @@ html.loader-gate .loader-overlay,html.loader-gate .loader-overlay *{animation-pl
 
 /* the sport hero runs to the top edge behind the bar and the tabs, with no white strip above it */
 .skydive-hero:not(#zz):not(#zz){margin-top:-150px!important;padding-top:150px!important}
+
+/* Google's translate chrome never shows on the page */
+.goog-te-banner-frame,.skiptranslate>iframe,#goog-gt-tt,.goog-te-balloon-frame,.goog-tooltip,.goog-te-spinner-pos{display:none!important}
+html body{top:0!important;position:static!important}
+/* nav items keep their own box in every language: labels shorten inside the button, the bar never grows or overflows */
+.nav-links:not(#zz){flex-wrap:nowrap!important;overflow:hidden!important}
+.nav-hit:not(#zz),.nav-links .btn-fund:not(#zz){white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+.nav-links .btn-fund:not(#zz){flex:0 0 auto!important;max-width:190px!important}
+/* the three tabs stay centred in the same place, with more space under the bar */
+.hub-tabs:not(#zz){justify-content:center!important;margin-top:190px!important}
+.skydive-hero:not(#zz):not(#zz){margin-top:-190px!important;padding-top:190px!important}
