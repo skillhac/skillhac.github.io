@@ -498,3 +498,6 @@ html body{top:0!important;position:static!important}
 .skydive-hero:not(#zz):not(#zz) a[class*=btn],.skydive-hero:not(#zz):not(#zz) button{margin-left:auto!important;margin-right:auto!important;display:block!important;width:fit-content!important}
 /* the hero name scales with the width it has, so it never runs off either edge */
 .hero-name:not(#zz):not(#zz){font-size:min(8.6vw,8rem)!important;white-space:nowrap!important;max-width:100%!important}
+
+/* the hero name heading is left exactly as it was */
+.hero-name:not(#zz):not(#zz){font-size:revert-layer!important;max-width:none!important}
