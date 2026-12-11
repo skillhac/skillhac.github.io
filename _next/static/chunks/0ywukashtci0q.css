@@ -133,3 +133,11 @@ body > div:not(.about-page):not(.skydive-page):not(.roadmap-section) { padding-l
 .ladder-grid:has(.ladder-head-btn[aria-expanded="true"]){grid-template-columns:repeat(4,minmax(0,1fr))!important}
 .ladder-card:has(.ladder-head-btn[aria-expanded="true"]){grid-column:1/-1!important;order:99!important}
 }
+
+/* fix-20261211-ladder-hover */
+@media (min-width:761px){
+.ladder-card.active:not(:has(.ladder-head-btn[aria-expanded="true"])) .ladder-body{opacity:0!important;visibility:hidden!important;max-height:0!important}
+.ladder-card.active:not(:has(.ladder-head-btn[aria-expanded="true"])){box-shadow:none!important}
+.ladder-grid{align-items:stretch!important}
+.ladder-card{height:100%!important}
+}
