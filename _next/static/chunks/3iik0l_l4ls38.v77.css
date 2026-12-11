@@ -649,3 +649,8 @@ html body{top:0!important;position:static!important}
 .nav-links:not(#zz)>.nav-grp{min-width:0!important;overflow:hidden!important}
 .nav-links:not(#zz)>.nav-grp>*{flex:0 1 auto!important}
 .nav-links:not(#zz) .lang-pill{min-width:46px!important}
+
+/* one single row, never wrapped, at every width and in every language */
+.nav-links:not(#zz),.nav-links:not(#zz)>*,.nav-links:not(#zz) .nav-grp,.nav-links:not(#zz) .nav-half-left,.nav-links:not(#zz) .nav-half-right{flex-wrap:nowrap!important}
+.nav-links:not(#zz){grid-auto-flow:column!important}
+.nav-links:not(#zz) .nav-lang-item,.nav-links:not(#zz) .lang-pill{flex:0 0 auto!important;white-space:nowrap!important}
