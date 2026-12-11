@@ -133,13 +133,13 @@
 .mission-intro:not(#zz){padding-left:0!important;padding-right:0!important}
 }
 
-
 /* fix-20261211-ladder-3state */
 .ladder-card .ladder-more:not(#zz){font-size:0!important}
 .ladder-card .ladder-more:not(#zz)::after{content:"View more";font-size:.85rem;letter-spacing:.04em}
 .ladder-card[data-lad="full"] .ladder-more:not(#zz)::after{content:"View less"}
 @media (min-width:1101px){
 .ladder-card .ladder-detail:not(#zz){display:none!important;margin-top:0!important}
+.ladder-card.active .ladder-detail:not(#zz){display:none!important;margin-top:0!important}
 .ladder-card.active[data-lad="full"] .ladder-detail:not(#zz){display:block!important;margin-top:.8rem!important}
 }
 @media (max-width:1100px){
