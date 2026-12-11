@@ -632,3 +632,8 @@ html body{top:0!important;position:static!important}
 .nav-links:not(#zz)>.nav-half-left,.nav-links:not(#zz)>.nav-half-right{gap:16px!important}
 .nav-links:not(#zz) .nav-act{max-width:96px!important}
 .nav-links:not(#zz)>.nav-logo-item{width:48px!important;min-width:48px!important}
+
+/* pills keep their full label: the cap is wide enough for the longest label */
+.nav-links:not(#zz) .nav-act{max-width:118px!important}
+/* the hero display heading back at the size that filled the width */
+.hero-name:not(#zz):not(#zz){font-size:clamp(2.4rem,8.9vw,8rem)!important;max-width:100%!important}
