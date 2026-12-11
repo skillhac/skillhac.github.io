@@ -489,3 +489,9 @@ section[id], main section, .fmap, .roadmap-section, .home-vision-section, .galle
 
 /* My Vision text column widened to the margins he marked, still centred and comfortable */
 .about-vision-intro:not(#zz):not(#zz):not(#zz){max-width:820px!important}
+
+/* one shared content container: the text blocks on every page use the same measure with an even gap at each side */
+.container:not(#zz):not(#zz),.about-vision-intro:not(#zz):not(#zz),.mission-intro:not(#zz):not(#zz),.about-syam-text:not(#zz):not(#zz),.skydive-text:not(#zz):not(#zz),.fmap-note:not(#zz):not(#zz),.fmap-credit:not(#zz):not(#zz),.hero-desc:not(#zz):not(#zz),.fund-desc:not(#zz):not(#zz),.terms-main:not(#zz):not(#zz),.news-page-main:not(#zz):not(#zz),.timeline-content:not(#zz):not(#zz),.about-timeline-card:not(#zz):not(#zz){max-width:min(1200px,calc(100% - 96px))!important;width:100%!important;margin-left:auto!important;margin-right:auto!important}
+
+/* the floating mascot button sat over the page text; the pair itself stays */
+.cluster-home:not(#zz){display:none!important}
