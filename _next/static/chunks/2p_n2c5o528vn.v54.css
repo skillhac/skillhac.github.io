@@ -405,3 +405,6 @@ html.loader-gate .loader-overlay,html.loader-gate .loader-overlay *{animation-pl
 
 /* gallery page: the three-column stack fills the page container instead of stopping 216px short on the right */
 .gallery-section:not(#zz) .gallery-stack{max-width:none!important;width:100%!important;margin-left:0!important;margin-right:0!important}
+
+/* the floating pair sits at the same right edge on every page, including the sport pages whose own stylesheet moved it */
+.float-cluster:not(#zz):not(#zz){right:12px!important;left:auto!important;width:auto!important;transform:none!important}
