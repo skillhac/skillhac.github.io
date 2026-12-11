@@ -362,3 +362,6 @@ nav.nav-inner > .lang-pill.in-nav{position:static!important;inset:auto!important
 @keyframes introGone{to{opacity:0;visibility:hidden;pointer-events:none}}
 .loader-overlay:not(#zz){animation:introGone .3s ease 2s forwards!important;pointer-events:none!important}
 #loader[hidden]:not(#zz){display:none!important}
+
+/* fix-20261211-float-clear-of-text */
+.float-cluster.float-away:not(#zz),.social-strip.float-away:not(#zz),.fuel-tip.float-away:not(#zz){opacity:0!important;pointer-events:none!important;transform:translateY(-6px)!important;transition:opacity .18s ease,transform .18s ease!important}
