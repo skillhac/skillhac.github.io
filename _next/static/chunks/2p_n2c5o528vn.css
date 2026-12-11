@@ -207,26 +207,25 @@
 
 /* fix-20261211-skydive-left */
 #age-weight-health .skydive-text:not(#zz){text-align:left!important}
-
 /* fix-20261211-one-gutter */
 @media (min-width:701px){
-body>section:not(#zz),body>footer:not(#zz),main:not(#zz)>section:not(#zz),.about-page:not(#zz),.skydive-page:not(#zz){padding-left:24px!important;padding-right:24px!important}
-.news-section:not(#zz),.gallery-section:not(#zz),.news-page-main:not(#zz),.terms-main:not(#zz){padding-left:24px!important;padding-right:24px!important}
-.about-page:not(#zz)>main:not(#zz),.skydive-page:not(#zz)>main:not(#zz),.about-page:not(#zz) section:not(#zz),.skydive-page:not(#zz) section:not(#zz){padding-left:0!important;padding-right:0!important}
-.video-section:not(#zz),.about-timeline-section:not(#zz){padding-left:24px!important;padding-right:24px!important}
-.about-syam-section:not(#zz){padding-left:24px!important;padding-right:24px!important}
-.about-syam-section:not(#zz)>*:not(#zz),section:not([class]):not(#zz)>*:not(#zz){max-width:none!important;width:100%!important;margin-left:0!important;margin-right:0!important}
-.container:not(#zz),.terms-main:not(#zz),.news-page-main:not(#zz),.mission-intro:not(#zz),.video-section-content:not(#zz),.about-vision-intro:not(#zz),.skydive-hero-intro:not(#zz),.skydive-hero-content:not(#zz),.fmap-sub:not(#zz),.fmap-note:not(#zz),.skydive-text:not(#zz),.skydive-book-sub:not(#zz),.fund-desc:not(#zz),.about-timeline-container:not(#zz),.about-timeline-card:not(#zz),.timeline-content:not(#zz),.about-timeline-header:not(#zz){max-width:none!important;width:auto!important}
-.fmap-wrap:not(#zz) .fmap-form,.fmap-wrap:not(#zz) .fmap-modes,.fmap-wrap:not(#zz) .fmap-mapbox{max-width:none!important;width:auto!important}
-.ladder-grid:not(#zz){margin-right:0!important;width:100%!important}
+body>section:not(#zz):not(#zz),body>footer:not(#zz):not(#zz),main:not(#zz):not(#zz)>section:not(#zz):not(#zz),.about-page:not(#zz):not(#zz),.skydive-page:not(#zz):not(#zz){padding-left:24px!important;padding-right:24px!important}
+.news-section:not(#zz):not(#zz),.gallery-section:not(#zz):not(#zz),.news-page-main:not(#zz):not(#zz),.terms-main:not(#zz):not(#zz){padding-left:24px!important;padding-right:24px!important}
+.about-page:not(#zz):not(#zz)>main:not(#zz):not(#zz),.skydive-page:not(#zz):not(#zz)>main:not(#zz):not(#zz),.about-page:not(#zz):not(#zz) section:not(#zz):not(#zz),.skydive-page:not(#zz):not(#zz) section:not(#zz):not(#zz){padding-left:0!important;padding-right:0!important}
+.video-section:not(#zz):not(#zz),.about-timeline-section:not(#zz):not(#zz){padding-left:24px!important;padding-right:24px!important}
+.about-syam-section:not(#zz):not(#zz){padding-left:24px!important;padding-right:24px!important}
+.about-syam-section:not(#zz):not(#zz)>*:not(#zz):not(#zz),section[class=""]:not(#zz):not(#zz), main>section:not([id]):not(#zz):not(#zz)>*:not(#zz):not(#zz){max-width:none!important;width:100%!important;margin-left:0!important;margin-right:0!important}
+.container:not(#zz):not(#zz),.terms-main:not(#zz):not(#zz),.news-page-main:not(#zz):not(#zz),.mission-intro:not(#zz):not(#zz),.video-section-content:not(#zz):not(#zz),.about-vision-intro:not(#zz):not(#zz),.skydive-hero-intro:not(#zz):not(#zz),.skydive-hero-content:not(#zz):not(#zz),.fmap-sub:not(#zz):not(#zz),.fmap-note:not(#zz):not(#zz),.skydive-text:not(#zz):not(#zz),.skydive-book-sub:not(#zz):not(#zz),.fund-desc:not(#zz):not(#zz),.about-timeline-container:not(#zz):not(#zz),.about-timeline-card:not(#zz):not(#zz),.timeline-content:not(#zz):not(#zz),.about-timeline-header:not(#zz):not(#zz){max-width:none!important;width:auto!important}
+.fmap-wrap:not(#zz):not(#zz) .fmap-form,.fmap-wrap:not(#zz):not(#zz) .fmap-modes,.fmap-wrap:not(#zz):not(#zz) .fmap-mapbox{max-width:none!important;width:auto!important}
+.ladder-grid:not(#zz):not(#zz){margin-right:0!important;width:100%!important}
 }
 @media (max-width:700px){
-body>section:not(#zz),body>footer:not(#zz),main:not(#zz)>section:not(#zz),.about-page:not(#zz),.skydive-page:not(#zz){padding-left:16px!important;padding-right:16px!important}
-.news-section:not(#zz),.gallery-section:not(#zz),.news-page-main:not(#zz),.terms-main:not(#zz){padding-left:16px!important;padding-right:16px!important}
-.about-page:not(#zz)>main:not(#zz),.skydive-page:not(#zz)>main:not(#zz),.about-page:not(#zz) section:not(#zz),.skydive-page:not(#zz) section:not(#zz){padding-left:0!important;padding-right:0!important}
-.video-section:not(#zz),.about-timeline-section:not(#zz){padding-left:16px!important;padding-right:16px!important}
-.about-syam-section:not(#zz){padding-left:16px!important;padding-right:16px!important}
-.about-syam-section:not(#zz)>*:not(#zz),section:not([class]):not(#zz)>*:not(#zz){max-width:none!important;width:100%!important;margin-left:0!important;margin-right:0!important}
-.container:not(#zz),.terms-main:not(#zz),.news-page-main:not(#zz),.mission-intro:not(#zz),.video-section-content:not(#zz),.about-vision-intro:not(#zz),.skydive-hero-intro:not(#zz),.skydive-hero-content:not(#zz),.fmap-sub:not(#zz),.fmap-note:not(#zz),.skydive-text:not(#zz),.skydive-book-sub:not(#zz),.fund-desc:not(#zz),.about-timeline-container:not(#zz),.about-timeline-card:not(#zz),.timeline-content:not(#zz),.about-timeline-header:not(#zz){max-width:none!important;width:auto!important}
-.ladder-grid:not(#zz){margin-right:0!important;width:100%!important}
+body>section:not(#zz):not(#zz),body>footer:not(#zz):not(#zz),main:not(#zz):not(#zz)>section:not(#zz):not(#zz),.about-page:not(#zz):not(#zz),.skydive-page:not(#zz):not(#zz){padding-left:16px!important;padding-right:16px!important}
+.news-section:not(#zz):not(#zz),.gallery-section:not(#zz):not(#zz),.news-page-main:not(#zz):not(#zz),.terms-main:not(#zz):not(#zz){padding-left:16px!important;padding-right:16px!important}
+.about-page:not(#zz):not(#zz)>main:not(#zz):not(#zz),.skydive-page:not(#zz):not(#zz)>main:not(#zz):not(#zz),.about-page:not(#zz):not(#zz) section:not(#zz):not(#zz),.skydive-page:not(#zz):not(#zz) section:not(#zz):not(#zz){padding-left:0!important;padding-right:0!important}
+.video-section:not(#zz):not(#zz),.about-timeline-section:not(#zz):not(#zz){padding-left:16px!important;padding-right:16px!important}
+.about-syam-section:not(#zz):not(#zz){padding-left:16px!important;padding-right:16px!important}
+.about-syam-section:not(#zz):not(#zz)>*:not(#zz):not(#zz),section[class=""]:not(#zz):not(#zz), main>section:not([id]):not(#zz):not(#zz)>*:not(#zz):not(#zz){max-width:none!important;width:100%!important;margin-left:0!important;margin-right:0!important}
+.container:not(#zz):not(#zz),.terms-main:not(#zz):not(#zz),.news-page-main:not(#zz):not(#zz),.mission-intro:not(#zz):not(#zz),.video-section-content:not(#zz):not(#zz),.about-vision-intro:not(#zz):not(#zz),.skydive-hero-intro:not(#zz):not(#zz),.skydive-hero-content:not(#zz):not(#zz),.fmap-sub:not(#zz):not(#zz),.fmap-note:not(#zz):not(#zz),.skydive-text:not(#zz):not(#zz),.skydive-book-sub:not(#zz):not(#zz),.fund-desc:not(#zz):not(#zz),.about-timeline-container:not(#zz):not(#zz),.about-timeline-card:not(#zz):not(#zz),.timeline-content:not(#zz):not(#zz),.about-timeline-header:not(#zz):not(#zz){max-width:none!important;width:auto!important}
+.ladder-grid:not(#zz):not(#zz){margin-right:0!important;width:100%!important}
 }
