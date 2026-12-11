@@ -586,3 +586,8 @@ html body{top:0!important;position:static!important}
 /* the nav-grp anchors take the same row-set cap */
 .nav-links:not(#zz) .nav-grp a{max-width:var(--cap,186px)!important}
 .nav-links:not(#zz) .nav-grp .nav-act{max-width:min(var(--cap,104px),104px)!important}
+
+/* Fuel my dream in the nav is plain like Book Now: no glow, no outer light, no pulsing; colour and size unchanged */
+.nav-inner a[href*=buymeacoffee]:not(#zz){box-shadow:none!important;animation:none!important;filter:none!important;text-shadow:none!important}
+.nav-inner a[href*=buymeacoffee]:not(#zz):hover{box-shadow:none!important}
+.nav-inner a[href*=buymeacoffee]:not(#zz)::before,.nav-inner a[href*=buymeacoffee]:not(#zz)::after{display:none!important;box-shadow:none!important;background:none!important}
