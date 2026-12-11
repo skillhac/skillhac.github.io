@@ -637,3 +637,9 @@ html body{top:0!important;position:static!important}
 .nav-links:not(#zz) .nav-act{max-width:118px!important}
 /* the hero display heading back at the size that filled the width */
 .hero-name:not(#zz):not(#zz){font-size:clamp(2.4rem,8.9vw,8rem)!important;max-width:100%!important}
+
+/* nav type at the readable mid size; every action button fits its whole label with even padding, icons centred */
+.nav-hit:not(#zz){font-size:1.05rem!important}
+.nav-links:not(#zz) .nav-act{max-width:none!important;padding-left:14px!important;padding-right:14px!important;box-sizing:border-box!important;justify-content:center!important;text-align:center!important}
+.nav-links:not(#zz) .lang-pill{max-width:none!important;min-width:46px!important;padding-left:8px!important;padding-right:8px!important;box-sizing:border-box!important;justify-content:center!important}
+.nav-links:not(#zz)>.nav-half-left,.nav-links:not(#zz)>.nav-half-right{justify-content:space-between!important}
