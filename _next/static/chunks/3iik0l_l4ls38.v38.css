@@ -450,3 +450,7 @@ nav.nav-inner > .lang-pill.in-nav{position:static!important;inset:auto!important
 
 /* the three-column nav row now ends where the hero's row ends, 13px inside the bar's inner right edge */
 .nav-links:not(#zz):has(>.nav-grp-left){padding-right:22px!important}
+
+/* cross-page alignment: on journey, skydive and speaking the runtime nav used a stretched three-column grid, so the row ended further right than the hero's flex row at some widths. Use the hero's own flex row there. */
+.nav-links:not(#zz):has(>.nav-grp-left){display:flex!important;grid-template-columns:none!important;justify-content:flex-start!important;align-items:center!important;gap:20px!important;width:auto!important;padding-right:0!important}
+.nav-links:not(#zz)>.nav-grp{flex:0 0 auto!important}
