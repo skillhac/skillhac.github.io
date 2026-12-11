@@ -486,3 +486,6 @@ section[id], main section, .fmap, .roadmap-section, .home-vision-section, .galle
 
 /* enquiry notes: one left-aligned 700px column with the form */
 .fmap-wrap:not(#zz) .fmap-note,.fmap-wrap:not(#zz) .fmap-credit{max-width:700px!important;width:100%!important;margin-left:auto!important;margin-right:auto!important;text-align:left!important}
+
+/* My Vision text column widened to the margins he marked, still centred and comfortable */
+.about-vision-intro:not(#zz):not(#zz):not(#zz){max-width:820px!important}
