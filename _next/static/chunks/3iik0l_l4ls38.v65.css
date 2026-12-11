@@ -582,3 +582,7 @@ html body{top:0!important;position:static!important}
 /* item boxes take a cap the row sets for itself; 186px is the English maximum */
 .nav-links:not(#zz) a{max-width:var(--cap,186px)!important}
 .nav-links:not(#zz) .nav-act{max-width:min(var(--cap,104px),104px)!important}
+
+/* the nav-grp anchors take the same row-set cap */
+.nav-links:not(#zz) .nav-grp a{max-width:var(--cap,186px)!important}
+.nav-links:not(#zz) .nav-grp .nav-act{max-width:min(var(--cap,104px),104px)!important}
