@@ -547,3 +547,11 @@ html body{top:0!important;position:static!important}
 /* the sport tabs sit above the hero image instead of behind it */
 .hub-tabs:not(#zz){position:relative!important;z-index:6!important;display:flex!important;justify-content:center!important;gap:16px!important}
 .skydive-hero:not(#zz){z-index:1!important}
+
+/* the bar never exceeds the window, so it fits at any width; the labels and gaps give way instead */
+.nav-inner:not(#zz):not(#zz){max-width:calc(100vw - 24px)!important;box-sizing:border-box!important}
+/* the logo glow is a scaled radial gradient on its own layer instead of a large blurred shadow, which bands at fractional scaling */
+.nav-logo-item{position:relative!important}
+.nav-logo-item::before{content:"";position:absolute!important;left:50%!important;top:50%!important;width:150%!important;height:150%!important;transform:translate(-50%,-50%)!important;border-radius:50%!important;background:radial-gradient(circle,rgba(255,211,19,.60) 0%,rgba(255,211,19,.34) 38%,rgba(255,211,19,.12) 60%,rgba(255,211,19,0) 72%)!important;pointer-events:none!important;z-index:0!important}
+.nav-logo-item>*{position:relative!important;z-index:1!important}
+.nav-logo-badge,.nav-logo,.nav-logo-item{box-shadow:none!important;filter:none!important;animation:none!important}
