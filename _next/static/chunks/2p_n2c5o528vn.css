@@ -159,3 +159,7 @@
 .ladder-card:has(.ladder-head-btn[aria-expanded="true"])>.ladder-body>.ladder-more{grid-row:4!important}
 .ladder-card:has(.ladder-head-btn[aria-expanded="true"])>.ladder-body>.ladder-detail{grid-row:5!important}
 }
+
+/* fix-20261211-face-boxes */
+.ladder-face-cost:not(#zz){min-height:var(--face-cost,0px)!important}
+.ladder-face-when:not(#zz){min-height:var(--face-when,0px)!important}
