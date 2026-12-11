@@ -487,3 +487,14 @@ html body{top:0!important;position:static!important}
 
 /* My Vision sits on the same shared container as the other pages and its lines start on one edge */
 .about-vision-intro:not(#zz):not(#zz):not(#zz){max-width:min(1200px,calc(100% - 96px))!important;width:100%!important;margin-left:auto!important;margin-right:auto!important;text-align:left!important}
+
+/* one shared container: a small equal gutter at each side, page used, lines long */
+@media (min-width:1440px){.about-vision-intro:not(#zz):not(#zz),.timeline-content:not(#zz):not(#zz),.skydive-text:not(#zz):not(#zz),.terms-main:not(#zz):not(#zz),.privacy-main:not(#zz):not(#zz),.risk-main:not(#zz):not(#zz),.refund-main:not(#zz):not(#zz),main p:not(#zz):not(#zz){max-width:calc(100% - 128px)!important;width:100%!important;margin-left:auto!important;margin-right:auto!important}}
+@media (min-width:1280px) and (max-width:1439px){.about-vision-intro:not(#zz):not(#zz),.timeline-content:not(#zz):not(#zz),.skydive-text:not(#zz):not(#zz),.terms-main:not(#zz):not(#zz),.privacy-main:not(#zz):not(#zz),.risk-main:not(#zz):not(#zz),.refund-main:not(#zz):not(#zz),main p:not(#zz):not(#zz){max-width:calc(100% - 96px)!important;width:100%!important;margin-left:auto!important;margin-right:auto!important}}
+@media (min-width:1024px) and (max-width:1279px){.about-vision-intro:not(#zz):not(#zz),.timeline-content:not(#zz):not(#zz),.skydive-text:not(#zz):not(#zz),.terms-main:not(#zz):not(#zz),.privacy-main:not(#zz):not(#zz),.risk-main:not(#zz):not(#zz),.refund-main:not(#zz):not(#zz),main p:not(#zz):not(#zz){max-width:calc(100% - 64px)!important;width:100%!important;margin-left:auto!important;margin-right:auto!important}}
+@media (max-width:1023px){.about-vision-intro:not(#zz):not(#zz),.timeline-content:not(#zz):not(#zz),.skydive-text:not(#zz):not(#zz),.terms-main:not(#zz):not(#zz),.privacy-main:not(#zz):not(#zz),.risk-main:not(#zz):not(#zz),.refund-main:not(#zz):not(#zz),main p:not(#zz):not(#zz){max-width:calc(100% - 40px)!important;width:100%!important;margin-left:auto!important;margin-right:auto!important}}
+/* sport hero copy centred, button centred under it */
+.skydive-hero:not(#zz):not(#zz),.skydive-hero:not(#zz):not(#zz) .skydive-hero-content,.skydive-hero:not(#zz):not(#zz) .skydive-hero-intro{text-align:center!important}
+.skydive-hero:not(#zz):not(#zz) a[class*=btn],.skydive-hero:not(#zz):not(#zz) button{margin-left:auto!important;margin-right:auto!important;display:block!important;width:fit-content!important}
+/* the hero name scales with the width it has, so it never runs off either edge */
+.hero-name:not(#zz):not(#zz){font-size:min(8.6vw,8rem)!important;white-space:nowrap!important;max-width:100%!important}
