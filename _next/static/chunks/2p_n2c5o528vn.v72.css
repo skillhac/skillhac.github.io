@@ -508,3 +508,9 @@ html body{top:0!important;position:static!important}
 .nav-links:not(#zz) .nav-act{font-size:.8rem!important}
 .nav-links:not(#zz) .nav-logo-item{display:flex!important;align-items:center!important;justify-content:center!important}
 .nav-links:not(#zz) .lang-pill{display:flex!important;align-items:center!important;justify-content:center!important}
+
+/* the logo is the midpoint: the row is two halves laid out around it */
+.nav-links:not(#zz){display:grid!important;grid-template-columns:1fr auto 1fr!important;column-gap:20px!important;align-items:center!important;justify-content:initial!important}
+.nav-links:not(#zz)>.nav-half-left{display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:20px!important;list-style:none!important;margin:0!important;padding:0!important;min-width:0!important}
+.nav-links:not(#zz)>.nav-half-right{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:20px!important;list-style:none!important;margin:0!important;padding:0!important;min-width:0!important}
+.nav-links:not(#zz)>.nav-logo-item{justify-self:center!important}
