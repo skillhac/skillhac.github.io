@@ -67,3 +67,16 @@
 .fmap-wrap:not(#zz) .fmap-form,.fmap-wrap:not(#zz) .fmap-modes{max-width:none!important;width:auto!important}
 .fmap-wrap:not(#zz) .fmap-mapbox{max-width:none!important;width:auto!important}
 .skydive-page .fmap .fmap-sub:not(#zz),.skydive-page .fmap .fmap-note:not(#zz){max-width:var(--content-w)!important;width:var(--content-w)!important;margin-left:auto!important;margin-right:auto!important}
+
+/* fix-20261211-finder-buttons */
+.fmap-wrap:not(#zz) .fmap-form:not(#zz){flex-flow:row wrap!important;justify-content:center!important;align-items:center!important;gap:.8rem!important}
+.fmap-wrap:not(#zz) .fmap-form:not(#zz)>input,.fmap-wrap:not(#zz) .fmap-form:not(#zz)>select{flex:0 1 min(520px,100%)!important;width:min(520px,100%)!important;max-width:min(520px,100%)!important;height:60px!important;min-height:60px!important;max-height:60px!important;font-size:1rem!important}
+.fmap-wrap:not(#zz) .fmap-form:not(#zz)>button{flex:0 0 auto!important;height:auto!important;min-height:60px!important;max-height:none!important;padding:1rem 2.4rem!important;font-size:1.1rem!important;font-weight:700!important;line-height:1.1!important;min-width:230px!important;border-radius:999px!important;box-sizing:border-box!important}
+@media (max-width:700px){
+ .fmap-wrap:not(#zz) .fmap-form:not(#zz)>input,.fmap-wrap:not(#zz) .fmap-form:not(#zz)>select{flex:0 0 100%!important;width:100%!important;max-width:100%!important;height:56px!important;min-height:56px!important;max-height:56px!important}
+ .fmap-wrap:not(#zz) .fmap-form:not(#zz)>button{flex:0 0 100%!important;width:100%!important;min-width:0!important;min-height:56px!important;padding:.9rem 1.2rem!important;font-size:1rem!important}
+}
+
+/* fix-20261211-finder-para */
+.fmap-wrap:not(#zz) .fmap-sub:not(#zz),.fmap-wrap:not(#zz) .fmap-note:not(#zz),.fmap:not(#zz) .fmap-sub:not(#zz),.fmap:not(#zz) .fmap-note:not(#zz){width:auto!important;max-width:min(var(--content-w,1104px),100%)!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box!important;overflow-wrap:break-word!important;padding-left:0!important;padding-right:0!important}
+.skydive-page:not(#zz) .fmap:not(#zz) h2:not(#zz){max-width:100%!important;box-sizing:border-box!important;overflow-wrap:break-word!important}
