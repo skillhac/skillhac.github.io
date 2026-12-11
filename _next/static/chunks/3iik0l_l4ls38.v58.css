@@ -544,3 +544,8 @@ html body{top:0!important;position:static!important}
 .nav-hit.marq,.nav-links .btn-fund.marq{display:inline-block!important;white-space:nowrap!important;text-overflow:clip!important;animation-duration:var(--mt,8s);animation-timing-function:linear;animation-iteration-count:infinite;animation-direction:alternate;animation-fill-mode:both}
 .nav-hit.marq{animation-name:navMarqRTL}
 .nav-links .btn-fund.marq{animation-name:navMarqLTR}
+
+/* nav items hold a fixed maximum box; a longer label travels inside it instead of pushing the row out of the bar */
+.nav-links:not(#zz) a{max-width:190px!important;overflow:hidden!important}
+.nav-links:not(#zz) .nav-hit{display:inline-block!important;max-width:100%!important}
+.nav-links:not(#zz) .btn-fund{max-width:190px!important}
