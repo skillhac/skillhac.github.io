@@ -50,19 +50,23 @@ setTimeout(function(){clearInterval(fast);setInterval(run,3000)},12000);
     var released=false;
     function release(){ if(released) return; released=true; root.classList.remove('loader-gate'); }
     var waits=[];
-    var vids=[].slice.call(document.querySelectorAll('video'));
-    vids.forEach(function(v){
+    [].slice.call(document.querySelectorAll('video')).forEach(function(v){
       waits.push(new Promise(function(res){
-        if(v.readyState>=3) return res();
+        if(v.readyState>=2) return res();
         v.addEventListener('canplay',res,{once:true});
         v.addEventListener('loadeddata',res,{once:true});
         v.addEventListener('error',res,{once:true});
       }));
     });
-    var imgs=[].slice.call(document.querySelectorAll('img')).filter(function(i){ return i.getBoundingClientRect().top < 1400; });
-    imgs.forEach(function(i){ if(i.decode){ waits.push(i.decode().catch(function(){})); } });
-    var floor=new Promise(function(r){ setTimeout(r,1200); });
-    var cap=new Promise(function(r){ setTimeout(r,12000); });
+    var vh=window.innerHeight||800;
+    [].slice.call(document.querySelectorAll('img')).forEach(function(i){
+      var r=i.getBoundingClientRect();
+      if(r.top>vh||r.bottom<0) return;
+      if(i.complete&&i.naturalWidth) return;
+      waits.push(new Promise(function(res){ i.addEventListener('load',res,{once:true}); i.addEventListener('error',res,{once:true}); }));
+    });
+    var floor=new Promise(function(r){ setTimeout(r,900); });
+    var cap=new Promise(function(r){ setTimeout(r,9000); });
     Promise.race([ Promise.all([Promise.all(waits),floor]), cap ]).then(release,release);
   }catch(e){ document.documentElement.classList.remove('loader-gate'); }
 })();
