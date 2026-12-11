@@ -533,3 +533,14 @@ html body{top:0!important;position:static!important}
 /* the three tabs stay centred in the same place, with more space under the bar */
 .hub-tabs:not(#zz){justify-content:center!important;margin-top:190px!important}
 .skydive-hero:not(#zz):not(#zz){margin-top:-190px!important;padding-top:190px!important}
+
+/* google translate chrome never shows */
+.skiptranslate{display:none!important}
+/* a label longer than its box travels inside the box; the box never changes size and English never moves */
+.nav-links:not(#zz)>li,.nav-links:not(#zz) .nav-pill-item{overflow:hidden!important}
+.nav-links:not(#zz) a,.nav-links:not(#zz) .btn-fund{overflow:hidden!important}
+@keyframes navMarqRTL{from{transform:translateX(0)}to{transform:translateX(calc(-1 * var(--md)))}}
+@keyframes navMarqLTR{from{transform:translateX(calc(-1 * var(--md)))}to{transform:translateX(0)}}
+.nav-hit.marq,.nav-links .btn-fund.marq{display:inline-block!important;white-space:nowrap!important;text-overflow:clip!important;animation-duration:var(--mt,8s);animation-timing-function:linear;animation-iteration-count:infinite;animation-direction:alternate;animation-fill-mode:both}
+.nav-hit.marq{animation-name:navMarqRTL}
+.nav-links .btn-fund.marq{animation-name:navMarqLTR}
