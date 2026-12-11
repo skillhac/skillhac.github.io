@@ -252,3 +252,10 @@ body>section:not(#zz),body>footer:not(#zz),main>section:not(#zz),.about-page>mai
 .container:not(#zz),.terms-main:not(#zz),.news-page-main:not(#zz),.mission-intro:not(#zz),.video-section-content:not(#zz),.about-vision-intro:not(#zz),.skydive-hero-intro:not(#zz),.skydive-hero-content:not(#zz),.fmap-sub:not(#zz),.fmap-note:not(#zz),.skydive-text:not(#zz),.skydive-book-sub:not(#zz),.fund-desc:not(#zz),.about-timeline-container:not(#zz),.about-timeline-card:not(#zz),.timeline-content:not(#zz),.about-timeline-header:not(#zz),.skydive-narrow:not(#zz){max-width:none!important;width:auto!important}
 .ladder-grid:not(#zz){margin-right:0!important;width:100%!important}
 }
+
+/* fix-20261211-one-gutter-followup */
+.home-vision-section:not(#zz) .mission-intro:not(#zz){max-width:none!important;padding-left:0!important;padding-right:0!important;margin-left:0!important;margin-right:0!important}
+@media (min-width:761px){
+.ladder-grid:has(.ladder-head-btn[aria-expanded="true"]):not(#zz){grid-template-columns:repeat(5,minmax(0,1fr))!important}
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"]):not(#zz){grid-column:auto!important;order:0!important}
+}
