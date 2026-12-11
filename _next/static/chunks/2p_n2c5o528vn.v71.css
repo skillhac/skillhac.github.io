@@ -501,3 +501,10 @@ html body{top:0!important;position:static!important}
 
 /* the hero name heading is left exactly as it was */
 .hero-name:not(#zz):not(#zz){font-size:revert-layer!important;max-width:none!important}
+
+/* nav contents spread from one inner end of the bar to the other, evenly, at the original type size */
+.nav-links:not(#zz){justify-content:space-between!important;gap:10px!important}
+.nav-hit:not(#zz){font-size:1.35rem!important}
+.nav-links:not(#zz) .nav-act{font-size:.8rem!important}
+.nav-links:not(#zz) .nav-logo-item{display:flex!important;align-items:center!important;justify-content:center!important}
+.nav-links:not(#zz) .lang-pill{display:flex!important;align-items:center!important;justify-content:center!important}
