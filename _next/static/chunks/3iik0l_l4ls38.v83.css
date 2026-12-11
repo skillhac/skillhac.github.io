@@ -677,3 +677,7 @@ html body{top:0!important;position:static!important}
 #navbar .nav-inner a::before,#navbar .nav-inner a::after,#navbar .nav-inner label::before,#navbar .nav-inner label::after,#navbar .nav-inner button::before,#navbar .nav-inner button::after,#navbar .nav-inner span::before,#navbar .nav-inner span::after{content:none!important;display:none!important;background:none!important;box-shadow:none!important;animation:none!important;opacity:0!important;will-change:auto!important}
 #navbar,#navbar *,#navbar *::before,#navbar *::after{animation:none!important;will-change:auto!important}
 #navbar .nav-inner .nav-act,#navbar .nav-inner .lang-pill{box-shadow:none!important;filter:none!important}
+
+/* Google's translate gadget never renders inside or over the bar */
+#navbar #google_translate_element,#navbar .skiptranslate,#navbar .goog-te-gadget,#navbar .goog-te-gadget *,#navbar .goog-logo-link,#navbar .goog-te-gadget-icon{display:none!important;visibility:hidden!important;opacity:0!important;width:0!important;height:0!important;min-width:0!important;max-width:0!important;overflow:hidden!important;position:absolute!important;left:-9999px!important;top:auto!important;right:auto!important;pointer-events:none!important}
+body>.skiptranslate,.goog-te-banner-frame,#goog-gt-tt,.goog-te-balloon-frame,.goog-te-spinner-pos{display:none!important;visibility:hidden!important}
