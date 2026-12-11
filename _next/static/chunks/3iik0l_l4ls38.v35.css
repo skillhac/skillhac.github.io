@@ -441,3 +441,6 @@ nav.nav-inner > .lang-pill.in-nav{position:static!important;inset:auto!important
 #navbar .nav-links .nav-grp a.nav-act{height:2rem;padding:0 .9rem;font-size:.8rem;line-height:1;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;border-radius:999px;background:var(--yellow);color:#000;transform:none}
 #navbar .nav-links .nav-grp a.nav-act:hover{background:var(--yellow-dark)}
 #navbar .nav-links .nav-grp a.nav-act[href*=buymeacoffee]{box-shadow:0 0 12px 3px #ffd313a6}
+
+/* the three-column nav row on journey, skydive and speaking let its right group run to the bar's inner edge; hold it back by the same margin the hero's last item keeps */
+.nav-links:not(#zz):has(>.nav-grp-left){padding-right:12px!important}
