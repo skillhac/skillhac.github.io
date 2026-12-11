@@ -519,3 +519,6 @@ html.loader-gate .loader-overlay,html.loader-gate .loader-overlay *{animation-pl
 
 /* the floating pair sits at the same right edge on every page, including the sport pages whose own stylesheet moved it */
 .float-cluster:not(#zz):not(#zz){right:12px!important;left:auto!important;width:auto!important;transform:none!important}
+
+/* the sport hero runs to the top edge behind the bar and the tabs, with no white strip above it */
+.skydive-hero:not(#zz):not(#zz){margin-top:-150px!important;padding-top:150px!important}
