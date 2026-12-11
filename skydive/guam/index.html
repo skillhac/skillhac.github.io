@@ -16,13 +16,10 @@ function paint(nodes){var c=0;for(var i=0;i<nodes.length;i++){var t=cache[nodes[
 function inView(el){try{var r=el.getBoundingClientRect();return r.bottom>-200&&r.top<(window.innerHeight||900)+300}catch(e){return false}}
 function chunk(a,n){var o=[];for(var i=0;i<a.length;i+=n)o.push(a.slice(i,i+n));return o}
 function uniq(a){var s={},o=[];for(var i=0;i<a.length;i++){if(!s[a[i]]){s[a[i]]=1;o.push(a[i])}}return o}
-function group(g){var q=g.map(function(s){return "q="+encodeURIComponent(s)}).join("&");
- return fetch("https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl="+encodeURIComponent(L)+"&dt=t&"+q)
-  .then(function(r){return r.json()}).then(function(j){
-   g.forEach(function(s,idx){var e=Array.isArray(j)&&Array.isArray(j[idx])?j[idx]:null;
-    if(e&&Array.isArray(e)){var t=e.map(function(p){return (p&&p[0])||""}).join("");if(t)cache[s]=t;}});
-   try{localStorage.setItem(CKEY+L,JSON.stringify(cache))}catch(e){}
-   paint(collect());}).catch(function(){})}
+function one(s){return fetch("https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl="+encodeURIComponent(L)+"&dt=t&q="+encodeURIComponent(s))
+  .then(function(r){return r.json()}).then(function(j){var e=Array.isArray(j)?j[0]:null;
+   if(e&&Array.isArray(e)){var t=e.map(function(p){return (p&&p[0])||""}).join("");if(t){cache[s]=t;try{localStorage.setItem(CKEY+L,JSON.stringify(cache))}catch(x){}paint(collect());}}}).catch(function(){})}
+ function pool(list,n){var i=0,out=[];function next(){if(i>=list.length)return Promise.resolve();var s=list[i++];return one(s).then(next)}for(var k=0;k<n;k++)out.push(next());return Promise.all(out)}
 var busy=false;
 function run(){if(busy)return;var ns=collect();paint(ns);
  var todo=ns.filter(function(nd){return cache[nd.nodeValue]===undefined});
@@ -31,11 +28,11 @@ function run(){if(busy)return;var ns=collect();paint(ns);
  todo.forEach(function(nd){(inView(nd.parentElement)?vp:rest).push(nd.nodeValue)});
  vp=uniq(vp);rest=uniq(rest);if(!vp.length&&!rest.length)return;
  busy=true;
- var p=vp.length?Promise.all(chunk(vp,20).map(group)):Promise.resolve();
- p.then(function(){var r=rest.length?Promise.all(chunk(rest,20).map(group)):Promise.resolve();
-   return r;}).then(function(){busy=false}).catch(function(){busy=false});
+ var p=vp.length?pool(vp,6):Promise.resolve();
+ p.then(function(){return rest.length?pool(rest,6):Promise.resolve();
+   }).then(function(){busy=false}).catch(function(){busy=false});
 }
-document.documentElement.lang=L;
+document.documentElement.lang=L;try{document.documentElement.setAttribute("lang",L)}catch(e){}
 run();
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);
 window.addEventListener("load",run);
