@@ -593,3 +593,6 @@ html.nav-hidden .lang-pill,#navbar .lang-pill,#navbar .lang-pill.in-nav{opacity:
 
 /* Google translate's own attribution link and logo are removed page-wide, so nothing of theirs can sit in or over the bar */
 a[class*="VIpgJd"],img[src*="googlelogo"],a.goog-logo-link,#goog-gt-tt,.goog-te-balloon-frame,.goog-te-gadget-simple{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important;width:0!important;height:0!important;overflow:hidden!important}
+
+/* translated text inside the bar must stay visible: only Google's own attribution link and logo are hidden */
+#navbar font{display:inline!important;visibility:visible!important;opacity:1!important;width:auto!important;height:auto!important;overflow:visible!important;pointer-events:auto!important}
