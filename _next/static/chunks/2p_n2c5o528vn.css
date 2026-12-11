@@ -84,10 +84,11 @@
 .skydive-page:not(#zz) .fmap:not(#zz) h2:not(#zz){max-width:100%!important;box-sizing:border-box!important;overflow-wrap:break-word!important}
 
 
+
 /* fix-20261211-presponsor-align */
 .video-section:not(#zz){padding-left:5vw!important;padding-right:5vw!important}
 .about-page:not(#zz) .about-timeline-section:not(#zz){padding-left:5vw!important;padding-right:5vw!important}
 .home-vision-section:not(#zz){padding-left:5vw!important;padding-right:5vw!important}
 .home-vision-section:not(#zz) .mission-intro:not(#zz){max-width:1320px!important;padding-left:24px!important;padding-right:24px!important;margin-left:auto!important;margin-right:auto!important}
-@media (min-width:761px){.ladder-grid:not(#zz){width:auto!important;margin-right:140px!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:1rem!important}
+@media (min-width:761px){.ladder-grid:not(#zz){width:auto!important;margin-right:140px!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:1rem!important}
 .ladder-grid:not(#zz):has(.ladder-head-btn[aria-expanded="true"]){grid-template-columns:repeat(4,minmax(0,1fr))!important}}
