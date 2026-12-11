@@ -514,3 +514,10 @@ html body{top:0!important;position:static!important}
 .nav-links:not(#zz)>.nav-half-left{display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:20px!important;list-style:none!important;margin:0!important;padding:0!important;min-width:0!important}
 .nav-links:not(#zz)>.nav-half-right{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:20px!important;list-style:none!important;margin:0!important;padding:0!important;min-width:0!important}
 .nav-links:not(#zz)>.nav-logo-item{justify-self:center!important}
+
+/* nav: type and widths sized so both halves fit their columns with even gaps */
+.nav-hit:not(#zz){font-size:1.2rem!important}
+.nav-links:not(#zz){column-gap:16px!important}
+.nav-links:not(#zz)>.nav-half-left,.nav-links:not(#zz)>.nav-half-right{gap:16px!important}
+.nav-links:not(#zz) .nav-act{max-width:96px!important}
+.nav-links:not(#zz)>.nav-logo-item{width:48px!important;min-width:48px!important}
