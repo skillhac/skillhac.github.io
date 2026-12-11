@@ -689,3 +689,7 @@ html.nav-hidden .lang-pill,#navbar .lang-pill,#navbar .lang-pill.in-nav{opacity:
 #navbar .nav-links .nav-hit:not(#zz),#navbar .nav-links .btn-fund:not(#zz){max-width:none!important;width:auto!important;text-overflow:clip!important;overflow:visible!important}
 #navbar .nav-links .nav-pill-item:not(#zz),#navbar .nav-links>li:not(#zz){max-width:none!important}
 #navbar .nav-links .nav-pill-item a.nav-act:not(#zz){max-width:none!important;width:auto!important;padding-left:14px!important;padding-right:14px!important;white-space:nowrap!important;text-overflow:clip!important;overflow:visible!important}
+
+/* language globe keeps its round yellow pill */
+#navbar .nav-inner .lang-pill:not(#zz){width:52px!important;min-width:52px!important;max-width:52px!important;height:34px!important;flex:0 0 52px!important}
+#navbar .nav-inner .lang-pill .lang-label:not(#zz){width:36px!important;min-width:36px!important}
