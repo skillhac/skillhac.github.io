@@ -552,3 +552,9 @@ html body{top:0!important;position:static!important}
 
 /* the sport hero starts at the very top edge, behind the bar and the tabs */
 .skydive-hero:not(#zz):not(#zz){margin-top:-228px!important;padding-top:228px!important}
+
+/* nav boxes are capped at their English widths, so a longer label travels inside and the row keeps the English margins in every language */
+.nav-links:not(#zz) a{max-width:186px!important}
+.nav-links:not(#zz) .nav-act{max-width:112px!important}
+/* one prose container width: 1200px, or the page minus 96px on narrow screens */
+.about-vision-intro:not(#zz):not(#zz),.timeline-content:not(#zz):not(#zz),.skydive-text:not(#zz):not(#zz),.terms-main:not(#zz):not(#zz),.privacy-main:not(#zz):not(#zz),.risk-main:not(#zz):not(#zz),.refund-main:not(#zz):not(#zz),main p:not(#zz):not(#zz):not(.fmap-note){max-width:min(1200px,calc(100% - 96px))!important;width:100%!important;margin-left:auto!important;margin-right:auto!important}
