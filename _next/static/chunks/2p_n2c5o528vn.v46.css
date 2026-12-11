@@ -366,3 +366,12 @@ nav.nav-inner > .lang-pill.in-nav{position:static!important;inset:auto!important
 /* enquiry section notes: one column, left aligned, the same 700px measure as the form, instead of a narrow half-width block plus a wide centred credit */
 .skydive-form:not(#zz)>p{grid-column:1/-1!important;width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important;text-align:left!important}
 .fmap-note:not(#zz),.fmap-credit:not(#zz){max-width:700px!important;width:100%!important;margin-left:auto!important;margin-right:auto!important;text-align:left!important}
+
+/* section jumps must clear the fixed bar instead of landing under it */
+section[id], main section, .fmap, .roadmap-section, .home-vision-section, .gallery-section, .news-section{scroll-margin-top:96px!important}
+
+/* the hub tabs were absolutely positioned, so they stayed on screen and rendered over the map once their header scrolled under the bar */
+.hub-tabs:not(#zz){position:static!important;transform:none!important;z-index:auto!important}
+
+/* enquiry notes: one left-aligned 700px column with the form */
+.fmap-wrap:not(#zz) .fmap-note,.fmap-wrap:not(#zz) .fmap-credit{max-width:700px!important;width:100%!important;margin-left:auto!important;margin-right:auto!important;text-align:left!important}
