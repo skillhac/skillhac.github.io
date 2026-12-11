@@ -297,7 +297,7 @@ nav.nav-inner > .lang-pill.in-nav{position:static!important;inset:auto!important
 .partner-total-btn:not(#zz){width:fit-content!important;max-width:fit-content!important;margin-left:auto!important;margin-right:auto!important;padding-left:1.4rem!important;padding-right:1.4rem!important}
 
 /* nav visibility + float cluster + journey hero clearance (final) */
-html.nav-hidden #navbar,#navbar.nav-hidden{opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:none!important}
+html.nav-hidden #navbar,#navbar.nav-hidden{opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:translate(-50%)!important}
 html.nav-hidden .lang-pill{opacity:1!important;pointer-events:auto!important}
 .float-cluster{left:auto!important;right:12px!important;bottom:14px!important;transform:scale(.9)!important;transform-origin:bottom right!important}
 @media (min-width:901px){.float-cluster{right:18px!important;bottom:18px!important;transform:scale(1.05)!important}}
@@ -307,3 +307,4 @@ html.nav-hidden .lang-pill{opacity:1!important;pointer-events:auto!important}
 /* journey heading clearance (final) */
 .about-timeline-section{padding-top:112px!important}
 @media (max-width:900px){.about-timeline-section{padding-top:98px!important}}
+/* nav-align-2 */@media (min-width:641px){#navbar .nav-links{justify-content:center!important;gap:.1rem!important}#navbar .nav-links>li.nav-logo-item{order:-1!important;margin:0 .5rem 0 0!important}#navbar .nav-inner{gap:.35rem!important;padding-left:1rem!important;padding-right:1rem!important;max-height:none!important;overflow:visible!important}#navbar .nav-links a{padding:.38rem .68rem!important}}@media (min-width:641px) and (max-width:1120px){#navbar .nav-links a{font-size:.95rem!important;padding:.34rem .5rem!important}#navbar .nav-links>li.nav-logo-item{margin-right:.3rem!important}}
