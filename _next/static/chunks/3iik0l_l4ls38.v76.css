@@ -643,3 +643,9 @@ html body{top:0!important;position:static!important}
 .nav-links:not(#zz) .nav-act{max-width:none!important;padding-left:14px!important;padding-right:14px!important;box-sizing:border-box!important;justify-content:center!important;text-align:center!important}
 .nav-links:not(#zz) .lang-pill{max-width:none!important;min-width:46px!important;padding-left:8px!important;padding-right:8px!important;box-sizing:border-box!important;justify-content:center!important}
 .nav-links:not(#zz)>.nav-half-left,.nav-links:not(#zz)>.nav-half-right{justify-content:space-between!important}
+
+/* the sport pages' two halves must be allowed to shrink so the logo lands dead centre there too */
+.nav-links:not(#zz){grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important}
+.nav-links:not(#zz)>.nav-grp{min-width:0!important;overflow:hidden!important}
+.nav-links:not(#zz)>.nav-grp>*{flex:0 1 auto!important}
+.nav-links:not(#zz) .lang-pill{min-width:46px!important}
