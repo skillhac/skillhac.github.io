@@ -261,3 +261,9 @@ body>section:not(#zz),body>footer:not(#zz),main>section:not(#zz),.about-page>mai
 
 /* fix-20261211-nav-lang-phone */
 nav.nav-inner > .lang-pill.in-nav{position:static!important;inset:auto!important;top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;transform:none!important;margin:0 0 0 8px!important;z-index:auto!important}
+
+
+/* fix-20261211-intro-never-blocks */
+@keyframes introGone{to{opacity:0;visibility:hidden;pointer-events:none}}
+.loader-overlay:not(#zz){animation:introGone .3s ease 2s forwards!important;pointer-events:none!important}
+#loader[hidden]:not(#zz){display:none!important}
