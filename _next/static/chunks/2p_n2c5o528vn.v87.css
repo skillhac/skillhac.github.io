@@ -587,3 +587,6 @@ html.nav-hidden .lang-pill,#navbar .lang-pill,#navbar .lang-pill.in-nav{opacity:
 #navbar .nav-inner{position:relative!important}
 #navbar .nav-links{padding-right:66px!important;box-sizing:border-box!important;max-width:100%!important}
 #navbar .nav-inner .lang-pill:not(#zz){position:absolute!important;right:12px!important;top:50%!important;left:auto!important;bottom:auto!important;transform:translateY(-50%)!important;margin:0!important;z-index:5!important;flex:none!important}
+
+/* Google's own gadget nodes (obfuscated VIpgJd classes, logo image, font wrappers) never show in the bar */
+#navbar [class*="VIpgJd"],#navbar [class*="goog"],#navbar [id*="goog"],#navbar img[src*="googlelogo"],#navbar a[href*="translate.google"],#navbar font{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important;width:0!important;height:0!important;overflow:hidden!important}
