@@ -498,3 +498,7 @@ section[id], main section, .fmap, .roadmap-section, .home-vision-section, .galle
 
 /* the loader is a preload gate: its animations hold while the hero assets are still coming, then resume */
 html.loader-gate .loader-overlay,html.loader-gate .loader-overlay *{animation-play-state:paused!important}
+
+/* nothing of the page reads through the fixed bar, and the sport tabs start below it instead of peeking above at scroll zero */
+.nav-inner:not(#zz):not(#zz){background:rgba(10,10,10,.88)!important}
+.hub-tabs:not(#zz){margin-top:108px!important}
