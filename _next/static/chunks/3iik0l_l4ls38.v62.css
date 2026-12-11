@@ -564,3 +564,8 @@ html body{top:0!important;position:static!important}
 .nav-links:not(#zz) .marq-in.marq-in-anim{animation-name:navMarqLTR;animation-duration:var(--mt,8s);animation-timing-function:linear;animation-iteration-count:infinite;animation-direction:alternate;animation-fill-mode:both}
 .nav-hit.marq{animation-name:navMarqRTL!important}
 .nav-links:not(#zz) .btn-fund.marq{animation-name:none!important}
+
+/* the travelling label shows the whole text, not an ellipsis, and the pills keep clear space inside the bar */
+.nav-hit.marq:not(#zz){text-overflow:clip!important;overflow:hidden!important}
+.nav-links:not(#zz) .nav-act{max-width:104px!important}
+.nav-links:not(#zz) .nav-pill-item:last-of-type a{max-width:104px!important}
