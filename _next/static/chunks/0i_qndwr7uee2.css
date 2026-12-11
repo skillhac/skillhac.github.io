@@ -245,3 +245,10 @@ body > div:not(.about-page):not(.skydive-page):not(.roadmap-section) { padding-l
 .home-vision-section:not(#zz){padding-left:16px!important;padding-right:16px!important}
 .home-vision-section:not(#zz) .mission-intro:not(#zz){padding-left:0!important;padding-right:0!important}
 }
+
+/* fix-20261211-ladder-phone-preview */
+@media (max-width:760px){
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"])>.ladder-body>.ladder-intro{grid-column:1/-1!important;grid-row:3!important;margin-top:.45rem!important}
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"])>.ladder-body>.ladder-more{grid-row:4!important}
+.ladder-card:has(.ladder-head-btn[aria-expanded="true"])>.ladder-body>.ladder-detail{grid-row:5!important}
+}
