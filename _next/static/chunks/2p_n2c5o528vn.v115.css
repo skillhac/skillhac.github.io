@@ -668,3 +668,6 @@ a[class*="VIpgJd"],img[src*="googlelogo"],a.goog-logo-link,#goog-gt-tt,.goog-te-
 
 /* fix-20261212-loader-gone */
 html.loader-gone #loader,html.loader-gone #loader *,html.loader-gone .loader-open,html.loader-gone .loader-character{display:none!important;opacity:0!important;visibility:hidden!important}
+
+/* nav-grp-flatten */
+#navbar .nav-links li.nav-grp:not(#zz):not(#zz){display:contents!important}
