@@ -74,7 +74,8 @@
  function setup(){
   var sel=document.querySelector('.lang-select');if(!sel||sel.dataset.ux)return;sel.dataset.ux='1';
   [].slice.call(sel.options).forEach(function(o){if(o.value==='mni'||/Manipuri|Meitei/i.test(o.textContent)){o.remove();}});
-  sel.addEventListener('change',function(){var v=sel.value;banner('Translating…');try{document.cookie='googtrans=/en/'+v+';path=/';document.cookie='googtrans=/en/'+v+';path=/;domain=.'+location.hostname.replace(/^www\./,'');}catch(e){}});
+  sel.addEventListener('change',function(){var v=sel.value;if(!v||v==='en'){backToEnglish();return;}banner('Translating…');try{localStorage.setItem('sk_lang',v);}catch(e){}try{document.cookie='googtrans=/en/'+v+';path=/';document.cookie='googtrans=/en/'+v+';path=/;domain=.'+location.hostname.replace(/^www\./,'');}catch(e){}});
+ function backToEnglish(){try{var h=location.hostname.replace(/^www\./,'');document.cookie='googtrans=;path=/;expires=Thu, 01 Jan 1970 00:00:00 GMT';document.cookie='googtrans=;path=/;domain=.'+h+';expires=Thu, 01 Jan 1970 00:00:00 GMT';document.cookie='googtrans=;path=/;domain='+location.hostname+';expires=Thu, 01 Jan 1970 00:00:00 GMT';}catch(e){}try{localStorage.removeItem('sk_lang');Object.keys(localStorage).forEach(function(k){if(k.indexOf('sk_tr_')===0)localStorage.removeItem(k);});}catch(e){}banner('Back to English…');setTimeout(function(){location.reload();},150);}
  }
  setup();document.addEventListener('DOMContentLoaded',setup);setTimeout(setup,800);setTimeout(setup,2000);
  try{var m=document.cookie.match(/googtrans=\/en\/([a-zA-Z-]+)/);if(m&&m[1]&&m[1]!=='en'){banner('Translating…');var n=0,iv=setInterval(function(){n++;var cls=document.documentElement.className||'';if(cls.indexOf('translated')>=0){clearInterval(iv);banner('',1);}else if(n>50){clearInterval(iv);banner('Translation could not be applied. Showing English.',6000);}},200);}}catch(e){}
