@@ -73,6 +73,7 @@
   var ch=document.querySelector(".loader-character,.loader-char");if(ch){ch.style.transition="transform .25s linear";ch.style.transform="translateY("+(-18+38*frac)+"vh)";}
   if(el>=2500&&(p||el>=9000))reveal();
  }
+ setTimeout(function(){climb();setInterval(climb,2000);},2200);
  setInterval(tick,60);
 })();</script><script data-nav-globe="1">(function(){
  function place(){
