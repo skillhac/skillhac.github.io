@@ -753,3 +753,6 @@ a[class*="VIpgJd"],img[src*="googlelogo"],a.goog-logo-link,#goog-gt-tt,.goog-te-
 /* the gap is the English gap in every language: only the type ever shrinks */
 #navbar ul.nav-links:not(#zz):not(#zz){gap:20px!important}
 #navbar ul.nav-links .nav-logo-item:not(#zz){margin-right:-7px!important}
+
+/* the logo's visible edge sits on the same gap as every other pair */
+#navbar ul.nav-links .nav-logo-item:not(#zz){margin-right:0!important;margin-left:0!important}
