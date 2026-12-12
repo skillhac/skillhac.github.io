@@ -25,28 +25,31 @@
   }
   a.btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 </style>
-<script data-fast-loader="1">(function(){
- var hidden=false;
- function hide(){
-  if(hidden)return;hidden=true;
-  var l=document.getElementById('loader');
-  if(l){l.classList.add('done');l.style.transition='opacity .22s ease';l.style.opacity='0';l.style.pointerEvents='none';
-   setTimeout(function(){try{l.style.display='none';l.setAttribute('aria-hidden','true');}catch(e){}},260);}
+<script data-fast-loader="2">(function(){
+ var t0=Date.now(),done=false;
+ function hide(l){
+  done=true;
+  l.classList.add('done');
+  l.style.transition='opacity .2s ease';
+  l.style.opacity='0';
+  l.style.pointerEvents='none';
+  setTimeout(function(){try{l.style.display='none';l.setAttribute('aria-hidden','true');}catch(e){}},240);
   try{document.body.style.overflow='';document.documentElement.style.overflow='';}catch(e){}
  }
- function onVideo(){
-  var v=document.querySelector('video');
-  if(!v)return false;
-  if(v.readyState>=3){hide();return true;}
-  ['canplay','loadeddata','playing','error'].forEach(function(ev){v.addEventListener(ev,hide,{once:true});});
-  return true;
+ function tick(){
+  var l=document.getElementById('loader');
+  if(l){
+   var v=document.querySelector('video');
+   var ready=!!(v&&v.readyState>=3);
+   if(done){ if(getComputedStyle(l).display!=='none'){l.style.display='none';} }
+   else if(ready||Date.now()-t0>1800){ hide(l); }
+  }
+  if(Date.now()-t0>30000&&tick.iv)clearInterval(tick.iv);
  }
- var tries=0,iv=setInterval(function(){tries++;if(onVideo()||tries>20)clearInterval(iv);},150);
- document.addEventListener('DOMContentLoaded',onVideo);
- window.addEventListener('load',onVideo);
- setTimeout(hide,1800);
- setTimeout(hide,2900);
- setInterval(function(){if(hidden){var l=document.getElementById('loader');if(l&&getComputedStyle(l).display!=='none'){l.style.display='none';}}},500);
+ tick.iv=setInterval(tick,80);
+ document.addEventListener('DOMContentLoaded',tick);
+ window.addEventListener('load',tick);
+ new MutationObserver(tick).observe(document.documentElement,{childList:true,subtree:true});
 })();</script></head>
 <body>
 <main>
