@@ -770,9 +770,3 @@ a[class*="VIpgJd"],img[src*="googlelogo"],a.goog-logo-link,#goog-gt-tt,.goog-te-
 @media (min-width:1100px){
  
 }
-
-/* fix-20261212-nav-even */
-#navbar .nav-inner .nav-logo-item:not(#zz):not(#zz){width:38px!important;min-width:38px!important;max-width:38px!important}
-@media (min-width:1100px){
- #navbar .lang-pill:not(#zz):not(#zz){position:static!important;right:auto!important;left:auto!important;top:auto!important;bottom:auto!important;transform:none!important;margin:0!important;flex:0 0 52px!important;width:52px!important;min-width:52px!important;max-width:52px!important;z-index:auto!important}
-}
