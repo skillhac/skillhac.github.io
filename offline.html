@@ -25,32 +25,7 @@
   }
   a.btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 </style>
-<script data-fast-loader="2">(function(){
- var t0=Date.now(),done=false;
- function hide(l){
-  done=true;
-  l.classList.add('done');
-  l.style.transition='opacity .2s ease';
-  l.style.opacity='0';
-  l.style.pointerEvents='none';
-  setTimeout(function(){try{l.style.display='none';l.setAttribute('aria-hidden','true');}catch(e){}},240);
-  try{document.body.style.overflow='';document.documentElement.style.overflow='';}catch(e){}
- }
- function tick(){
-  var l=document.getElementById('loader');
-  if(l){
-   var v=document.querySelector('video');
-   var ready=!!(v&&v.readyState>=3);
-   if(done){ if(getComputedStyle(l).display!=='none'){l.style.display='none';} }
-   else if(ready||Date.now()-t0>1800){ hide(l); }
-  }
-  if(Date.now()-t0>30000&&tick.iv)clearInterval(tick.iv);
- }
- tick.iv=setInterval(tick,80);
- document.addEventListener('DOMContentLoaded',tick);
- window.addEventListener('load',tick);
- new MutationObserver(tick).observe(document.documentElement,{childList:true,subtree:true});
-})();</script></head>
+</head>
 <body>
 <main>
   <div class="badge"><span class="disc" aria-hidden="true"></span>Skillhac</div>
