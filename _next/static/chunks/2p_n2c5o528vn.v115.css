@@ -659,3 +659,9 @@ a[class*="VIpgJd"],img[src*="googlelogo"],a.goog-logo-link,#goog-gt-tt,.goog-te-
 @media (min-width:1100px){
  
 }
+
+/* fix-20261212-loader-visibility */
+#loader .loader-character:not(#zz){width:auto!important;min-width:200px!important;height:auto!important;transform:none!important;zoom:1!important;z-index:6!important;opacity:1!important}
+#loader .loader-character img:not(#zz){width:200px!important;height:auto!important;min-width:200px!important;display:block!important;zoom:1!important}
+#loader .loader-open:not(#zz){z-index:7!important}
+#loader .loader-open.show:not(#zz){opacity:1!important;display:block!important}
