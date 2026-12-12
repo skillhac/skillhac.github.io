@@ -69,7 +69,7 @@
  setTimeout(place,600);setTimeout(place,1500);setTimeout(place,3000);
  setInterval(place,900);
 })();</script><script data-lang-ux="1">(function(){
- function banner(txt,ms){var d=document.getElementById('lang-banner');if(!d){d=document.createElement('div');d.id='lang-banner';d.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:24px;background:#111;color:#ffd313;padding:10px 18px;border-radius:999px;font:600 14px system-ui;z-index:2147483001;box-shadow:0 6px 20px rgba(0,0,0,.35)';document.body.appendChild(d);}if(!txt){d.remove();return;}d.textContent=txt;if(ms)setTimeout(function(){if(d.parentNode)d.remove();},ms);}
+ function banner(txt,ms){var d=document.getElementById('lang-banner');if(!d){d=document.createElement('div');d.id='lang-banner';d.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:24px;background:#111;color:#ffd313;padding:10px 18px;border-radius:999px;font:600 14px system-ui;z-index:2147483001;box-shadow:0 6px 20px rgba(0,0,0,.35)';document.body.appendChild(d);}if(!txt){d.remove();return;}d.textContent=txt;if(ms){d.dataset.fail='1';setTimeout(function(){if(d.parentNode)d.remove();},ms);}else{setTimeout(function(){var e=document.getElementById('lang-banner');if(e&&e.dataset.fail!=='1'&&e.parentNode)e.remove();},8000);}}
  function setup(){
   var sel=document.querySelector('.lang-select');if(!sel||sel.dataset.ux)return;sel.dataset.ux='1';
   [].slice.call(sel.options).forEach(function(o){if(o.value==='mni'||/Manipuri|Meitei/i.test(o.textContent)){o.remove();}});
