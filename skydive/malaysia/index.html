@@ -299,7 +299,7 @@ setTimeout(function(){clearInterval(fast);setInterval(run,3000)},12000);
       var src=document.querySelector('.lang-select');if(!src)return;
       var li=document.createElement('li');li.className='nav-lang';
       li.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.75rem 1rem;border-top:1px solid rgba(255,255,255,.18)';
-      var lab=document.createElement('span');lab.textContent='Language';lab.style.cssText='font-size:.95rem;opacity:.85';
+      var lab=document.createElement('span');lab.textContent='Language';lab.style.cssText='font-size:.95rem;color:#ffffff;opacity:.9';
       var sel=document.createElement('select');sel.className='sk-lang-mob';sel.setAttribute('aria-label','Choose language');
       sel.style.cssText='background:#ffd313;color:#000;border:1px solid #000;border-radius:8px;padding:.3rem .5rem;font-size:.9rem;max-width:60%';
       var cur='en';try{cur=localStorage.getItem('sk_lang')||'en';}catch(e){}
