@@ -52,7 +52,7 @@
   var num=document.querySelector(".loader-alt-num");
   var l=document.getElementById("loader");
   if(!l||!num)return;
-  if(revealed)return;
+  if(revealed){ if(l.style.display!=="none"){l.style.display="none";l.setAttribute("aria-hidden","true");} return; }
   var p=playable();
   if(p){val=4500;} else {val=Math.max(4500,val-260);}
   num.textContent=fmt(val);
