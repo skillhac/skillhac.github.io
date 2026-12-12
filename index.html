@@ -347,13 +347,17 @@ setTimeout(function(){clearInterval(fast);setInterval(run,3000)},12000);
   }
   function set(open){
     var b=build();
-    box.className='partner-total'+(open?' is-open':'');box.style.backgroundColor=open?'#f5c400':'';box.setAttribute('data-open',open?'1':'0');
+    var el=document.querySelector('.partner-total')||box;
+    el.className='partner-total'+(open?' is-open':'');
+    el.style.backgroundColor=open?'#f5c400':'';
+    el.setAttribute('data-open',open?'1':'0');
     b.style.display=open?'':'none';
     btn.setAttribute('aria-expanded',open?'true':'false');
     requestAnimationFrame(function(){
-      box.className='partner-total'+(open?' is-open':'');
-      box.style.backgroundColor=open?'#f5c400':'';
-      box.setAttribute('data-open',open?'1':'0');
+      var e2=document.querySelector('.partner-total');if(!e2)return;
+      e2.className='partner-total'+(open?' is-open':'');
+      e2.style.backgroundColor=open?'#f5c400':'';
+      e2.setAttribute('data-open',open?'1':'0');
     });
   }
   set(false);
