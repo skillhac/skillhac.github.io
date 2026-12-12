@@ -66,6 +66,12 @@
  window.addEventListener('load',place);
  setTimeout(place,600);setTimeout(place,1500);setTimeout(place,3000);
  setInterval(place,900);
+})();</script><script data-social-pin="1">(function(){
+ function pin(){var s=document.querySelector('.social-strip');if(!s)return;
+  s.style.setProperty('left','auto','important');s.style.setProperty('top','0px','important');s.style.setProperty('right','0px','important');s.style.setProperty('bottom','auto','important');s.style.setProperty('transform','none','important');}
+ try{Object.keys(localStorage).forEach(function(k){if(/social|strip|drag|mascot/i.test(k)){localStorage.removeItem(k);}}}catch(e){}
+ pin();document.addEventListener('DOMContentLoaded',pin);window.addEventListener('load',pin);
+ setTimeout(pin,800);setTimeout(pin,2000);setInterval(pin,1500);
 })();</script></head>
 <body>
 <main>
