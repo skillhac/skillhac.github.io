@@ -77,31 +77,39 @@ var fast=setInterval(run,350),t0=Date.now();
 setTimeout(function(){clearInterval(fast);setInterval(run,3000)},12000);
 }catch(e){}
 })();</script>
-<script data-nav-shrink="1">
+<script data-nav-shrink="2">
 (function(){
   var INSET=18,RESERVE=86,BASE_GAP=22,MIN_GAP=6,MIN_FS=7;
-  function bar(){return document.querySelector('.nav-inner');}
-  function row(){var b=bar();return b?b.querySelector('.nav-links'):null;}
-  function list(r){return [].slice.call(r.querySelectorAll('.nav-logo-item,.nav-hit,.btn-fund')).filter(function(e){return !e.closest('.lang-pill')&&e.getBoundingClientRect().width>0;});}
-  function total(l,g){var w=0;l.forEach(function(e){w+=e.getBoundingClientRect().width;});return w+g*(l.length-1);}
   function fit(){
     try{
-      var b=bar(),r=row();if(!b||!r)return;
-      var l=list(r);if(!l.length)return;
-      l.forEach(function(e){e.style.removeProperty('width');e.style.removeProperty('max-width');e.style.removeProperty('font-size');});
-      var avail=b.clientWidth-INSET-RESERVE;
+      var b=document.querySelector('.nav-inner');if(!b)return;
+      var r=b.querySelector('.nav-links');if(!r)return;
+      var texts=[].slice.call(r.querySelectorAll('.nav-hit,.btn-fund')).filter(function(e){return !e.closest('.lang-pill');});
+      if(!texts.length)return;
+      texts.forEach(function(e){e.style.removeProperty('width');e.style.removeProperty('max-width');e.style.removeProperty('font-size');});
+      var br=b.getBoundingClientRect(),limitL=br.left+INSET,limitR=br.right-RESERVE;
+      function span(){
+        var minL=1e9,maxR=-1e9;
+        [].slice.call(r.querySelectorAll('a,.nav-logo-item,.btn-fund')).forEach(function(e){
+          if(e.closest('.lang-pill'))return;
+          var q=e.getBoundingClientRect();
+          if(q.width>0){if(q.left<minL)minL=q.left;if(q.right>maxR)maxR=q.right;}
+        });
+        return {minL:minL,maxR:maxR};
+      }
       var gap=BASE_GAP,g=0;
       r.style.setProperty('gap',gap+'px','important');
-      r.style.setProperty('flex-wrap','nowrap','important');
       r.style.setProperty('padding-left',INSET+'px','important');
       r.style.setProperty('padding-right',RESERVE+'px','important');
-      while(total(l,gap)>avail&&gap>MIN_GAP&&g<40){gap--;r.style.setProperty('gap',gap+'px','important');g++;}
+      while(g<60){var s=span();if(s.maxR<=limitR&&s.minL>=limitL)break;if(gap<=MIN_GAP)break;gap--;r.style.setProperty('gap',gap+'px','important');g++;}
       g=0;
-      while(total(l,gap)>avail&&g<160){
+      while(g<240){
+        var s2=span();
+        if(s2.maxR<=limitR&&s2.minL>=limitL)break;
         var smallest=1e9;
-        l.forEach(function(e){var f=parseFloat(getComputedStyle(e).fontSize);if(f<smallest)smallest=f;});
+        texts.forEach(function(e){var f=parseFloat(getComputedStyle(e).fontSize);if(f<smallest)smallest=f;});
         if(smallest<=MIN_FS)break;
-        l.forEach(function(e){var f=parseFloat(getComputedStyle(e).fontSize);e.style.setProperty('font-size',(f-0.25)+'px','important');});
+        texts.forEach(function(e){var f=parseFloat(getComputedStyle(e).fontSize);e.style.setProperty('font-size',(f-0.2)+'px','important');});
         g++;
       }
     }catch(e){}
@@ -109,7 +117,8 @@ setTimeout(function(){clearInterval(fast);setInterval(run,3000)},12000);
   function run(){setTimeout(fit,150);setTimeout(fit,700);setTimeout(fit,1800);setTimeout(fit,3500);setTimeout(fit,6000);}
   try{
     var sel=document.querySelector('.lang-select');if(sel)sel.addEventListener('change',run);
-    var r=row();if(r&&window.MutationObserver)new MutationObserver(function(){run();}).observe(r,{childList:true,subtree:true,characterData:true});
+    var r=document.querySelector('.nav-links');
+    if(r&&window.MutationObserver)new MutationObserver(function(){run();}).observe(r,{childList:true,subtree:true,characterData:true});
   }catch(e){}
   if(document.readyState!=='loading')run();else document.addEventListener('DOMContentLoaded',run);
   window.addEventListener('load',run);window.addEventListener('resize',function(){setTimeout(fit,200);});
