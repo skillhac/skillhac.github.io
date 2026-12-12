@@ -78,9 +78,16 @@
   var h=window.innerHeight||900,target=Math.round(h*0.9-s.getBoundingClientRect().height);
   if(s._skA){try{s._skA.cancel();}catch(e){}}
   s.style.transform='translateY(0px)';
+  var ez='cubic-bezier(.22,1,.36,1)';
   try{
-   s._skA=s.animate([{transform:'translateY(0px)'},{transform:'translateY('+target+'px)'}],{duration:1150,easing:'cubic-bezier(.3,.7,.35,1)',fill:'forwards'});
-   s._skA.onfinish=function(){s.style.transform='translateY('+target+'px)';};
+   s._skA=s.animate([
+    {opacity:0,transform:'translateY(0px) rotate(-20deg)',easing:ez,offset:0},
+    {opacity:1,offset:0.15},
+    {opacity:1,transform:'translateY('+(target+14)+'px) rotate(5deg)',easing:ez,offset:0.6},
+    {transform:'translateY('+(target-8)+'px) rotate(-3deg)',easing:ez,offset:0.8},
+    {opacity:1,transform:'translateY('+target+'px) rotate(0deg)',offset:1}
+   ],{duration:1100,delay:100,fill:'both'});
+   s._skA.onfinish=function(){try{s._skA.cancel();}catch(e){}s.style.transform='translateY('+target+'px)';};
   }catch(e){s.style.transform='translateY('+target+'px)';}
  }
  function onScroll(){
