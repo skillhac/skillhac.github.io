@@ -97,17 +97,20 @@
  }
  setup();document.addEventListener('DOMContentLoaded',setup);setTimeout(setup,800);setTimeout(setup,2000);
  try{var m=document.cookie.match(/googtrans=\/en\/([a-zA-Z-]+)/);if(m&&m[1]&&m[1]!=='en'){banner('Translating…');var n=0,iv=setInterval(function(){n++;var cls=document.documentElement.className||'';if(cls.indexOf('translated')>=0){clearInterval(iv);banner('',1);}else if(n>50){clearInterval(iv);banner('Translation could not be applied. Showing English.',6000);}},200);}}catch(e){}
-})();</script><script data-sk-fall="3">(function(){
- var lastSeg=null,userMoved=false,ready=false;
+})();</script><script data-sk-fall="4">(function(){
+ var lastSeg=null,userMoved=false;
  function strip(){return document.querySelector('.social-strip');}
  function fall(){
   var s=strip();if(!s||userMoved)return;
-  var r=s.getBoundingClientRect();
-  if(r.top<80)return;
-  var drop=Math.round(r.top)+90;
-  s.style.transform='translateY(-'+drop+'px)';
+  var h=window.innerHeight||900,r=s.getBoundingClientRect();
+  var target=Math.round(h*0.9-r.height);
+  s.style.transition='none';
+  s.style.transform='translateY(0px)';
   void s.offsetHeight;
-  requestAnimationFrame(function(){s.style.transform='translateY(0)';});
+  requestAnimationFrame(function(){
+   s.style.transition='transform 1.15s cubic-bezier(.3,.7,.35,1)';
+   s.style.transform='translateY('+target+'px)';
+  });
  }
  function onScroll(){
   var h=window.innerHeight||900,y=window.pageYOffset||document.documentElement.scrollTop||0;
@@ -115,14 +118,10 @@
   if(lastSeg===null){lastSeg=seg;fall();return;}
   if(seg!==lastSeg){lastSeg=seg;fall();}
  }
- function start(){
-  var s=strip();if(!s)return;
-  s.addEventListener('pointerdown',function(){userMoved=true;},{once:true});
-  var tries=0,iv=setInterval(function(){tries++;var q=strip();if(q&&q.getBoundingClientRect().top>80){clearInterval(iv);ready=true;lastSeg=null;onScroll();}if(tries>40)clearInterval(iv);},250);
- }
+ function start(){var s=strip();if(s)s.addEventListener('pointerdown',function(){userMoved=true;},{once:true});onScroll();}
  if(document.readyState!=='loading')start();else document.addEventListener('DOMContentLoaded',start);
  window.addEventListener('load',start);
- window.addEventListener('scroll',function(){if(ready)onScroll();},{passive:true});
+ window.addEventListener('scroll',onScroll,{passive:true});
 })();</script></head>
 <body>
 <main>
