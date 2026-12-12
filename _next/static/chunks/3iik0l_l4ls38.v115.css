@@ -782,3 +782,7 @@ html.loader-gone #loader,html.loader-gone #loader *,html.loader-gone .loader-ope
 
 /* nav-grp-flatten */
 #navbar .nav-links li.nav-grp:not(#zz):not(#zz){display:contents!important}
+
+/* fix-20261212-sk-restore */
+.social-strip .sk-char:not(#zz):not(#zz){animation:2.4s ease-in-out infinite sk-bob,1.6s ease-in-out infinite sk-edge!important}
+.social-strip:not(#zz){transition:transform 1.15s cubic-bezier(.3,.7,.35,1)!important;will-change:transform}
