@@ -707,23 +707,3 @@ a[class*="VIpgJd"],img[src*="googlelogo"],a.goog-logo-link,#goog-gt-tt,.goog-te-
 
 /* translated text inside the bar must stay visible: only Google's own attribution link and logo are hidden */
 #navbar font{display:inline!important;visibility:visible!important;opacity:1!important;width:auto!important;height:auto!important;overflow:visible!important;pointer-events:auto!important}
-
-/* when a translation is active the labels are longer, so they are capped and the row keeps its geometry */
-html.translated-ltr #navbar .nav-links .nav-hit,html.translated-rtl #navbar .nav-links .nav-hit{max-width:150px!important;overflow:hidden!important;text-overflow:ellipsis!important}
-html.translated-ltr #navbar .nav-links .nav-pill-item a,html.translated-rtl #navbar .nav-links .nav-pill-item a{max-width:190px!important;overflow:hidden!important;text-overflow:ellipsis!important}
-
-/* translated state: pills and labels are capped so the pinned globe never overlaps them */
-html.translated-ltr #navbar .nav-links,html.translated-rtl #navbar .nav-links{padding-right:84px!important}
-html.translated-ltr #navbar .nav-links .btn-fund,html.translated-rtl #navbar .nav-links .btn-fund{max-width:150px!important;overflow:hidden!important;text-overflow:ellipsis!important}
-
-/* translated state: restore the original caps so the row fits and the pinned globe never overlaps a pill */
-html.translated-ltr #navbar .nav-links a.nav-act,html.translated-ltr #navbar .nav-links .btn-fund,html.translated-rtl #navbar .nav-links a.nav-act,html.translated-rtl #navbar .nav-links .btn-fund{max-width:110px!important;min-width:0!important;overflow:hidden!important;text-overflow:ellipsis!important;padding-left:10px!important;padding-right:10px!important}
-html.translated-ltr #navbar .nav-links .nav-hit,html.translated-rtl #navbar .nav-links .nav-hit{max-width:140px!important;overflow:hidden!important;text-overflow:ellipsis!important}
-
-/* translated labels and pills are set smaller so the whole row stays left of the pinned globe */
-html.translated-ltr #navbar .nav-links .nav-hit,html.translated-rtl #navbar .nav-links .nav-hit{font-size:13.5px!important}
-html.translated-ltr #navbar .nav-links .btn-fund,html.translated-ltr #navbar .nav-links a.nav-act,html.translated-rtl #navbar .nav-links .btn-fund,html.translated-rtl #navbar .nav-links a.nav-act{font-size:10.5px!important}
-
-/* translated rows tighten their gaps so the last pill clears the pinned globe */
-html.translated-ltr #navbar .nav-links,html.translated-rtl #navbar .nav-links{gap:8px!important}
-html.translated-ltr #navbar .nav-inner,html.translated-rtl #navbar .nav-inner{gap:8px!important}
