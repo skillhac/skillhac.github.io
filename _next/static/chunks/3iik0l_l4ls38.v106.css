@@ -735,3 +735,6 @@ a[class*="VIpgJd"],img[src*="googlelogo"],a.goog-logo-link,#goog-gt-tt,.goog-te-
 /* the row starts at the left inset: same shape as the id-weight rules it has to beat */
 #navbar ul.nav-links:not(#zz):not(#zz){justify-content:flex-start!important;gap:20px!important;padding-left:18px!important;padding-right:86px!important;display:flex!important;flex-wrap:nowrap!important;align-items:center!important}
 #navbar .nav-inner:not(#zz):not(#zz){justify-content:flex-start!important}
+
+/* items never shrink: the row's font and gap shrink instead, so the visible space between neighbours stays equal */
+#navbar ul.nav-links:not(#zz)>li,#navbar ul.nav-links:not(#zz) a,#navbar ul.nav-links:not(#zz) .nav-hit,#navbar ul.nav-links:not(#zz) .btn-fund{flex:0 0 auto!important;min-width:0!important;max-width:none!important}
