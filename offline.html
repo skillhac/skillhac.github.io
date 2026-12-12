@@ -79,7 +79,7 @@ setTimeout(function(){clearInterval(fast);setInterval(run,3000)},12000);
 })();</script>
 <script data-nav-shrink="2">
 (function(){
-  var INSET=14,RESERVE=92,BASE_GAP=22,MIN_GAP=6,MIN_FS=6;
+  var INSET=(window.innerWidth>=1100?22:14),RESERVE=(window.innerWidth>=1100?22:92),BASE_GAP=22,MIN_GAP=6,MIN_FS=6;
   function fit(){
     try{
       var b=document.querySelector('.nav-inner');if(!b)return;

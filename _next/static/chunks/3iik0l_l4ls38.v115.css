@@ -759,3 +759,14 @@ a[class*="VIpgJd"],img[src*="googlelogo"],a.goog-logo-link,#goog-gt-tt,.goog-te-
 
 /* left inset and reserved globe area used by the nav fit */
 #navbar ul.nav-links:not(#zz):not(#zz){padding-left:14px!important;padding-right:92px!important}
+
+/* fix-20261212-nav-gaps-3 */
+@media (min-width:1100px){#navbar .nav-inner .lang-pill:not(#zz):not(#zz){position:static!important;right:auto!important;left:auto!important;top:auto!important;bottom:auto!important;transform:none!important;margin:0!important;flex:0 0 52px!important;z-index:auto!important}}
+#navbar .nav-inner .nav-logo-item:not(#zz):not(#zz){padding-left:0!important;padding-right:0!important;margin-left:0!important}
+#navbar .nav-inner:not(#zz):not(#zz):not(#zz){width:auto!important;max-width:none!important}
+/* fix-20261212-nav-gaps-5 */
+#navbar .nav-inner .nav-logo-item:not(#zz):not(#zz){padding:0!important;margin:0!important;width:auto!important}
+#navbar .nav-inner .nav-logo-item a:not(#zz):not(#zz){display:block!important;width:38px!important;padding:0!important;margin:0!important}
+@media (min-width:1100px){
+ #navbar .nav-inner:not(#zz):not(#zz):not(#zz){padding-left:0!important;padding-right:0!important;width:fit-content!important;max-width:fit-content!important}
+}
