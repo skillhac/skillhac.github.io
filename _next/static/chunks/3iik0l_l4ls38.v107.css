@@ -738,3 +738,9 @@ a[class*="VIpgJd"],img[src*="googlelogo"],a.goog-logo-link,#goog-gt-tt,.goog-te-
 
 /* items never shrink: the row's font and gap shrink instead, so the visible space between neighbours stays equal */
 #navbar ul.nav-links:not(#zz)>li,#navbar ul.nav-links:not(#zz) a,#navbar ul.nav-links:not(#zz) .nav-hit,#navbar ul.nav-links:not(#zz) .btn-fund{flex:0 0 auto!important;min-width:0!important;max-width:none!important}
+
+/* below 640 the row is replaced by the mobile logo and the hamburger, exactly as the design had it */
+@media (max-width:640px){
+#navbar ul.nav-links:not(#zz):not(#zz):not(#zz){display:none!important}
+#navbar .hamburger:not(#zz):not(#zz):not(#zz){display:flex!important}
+}
