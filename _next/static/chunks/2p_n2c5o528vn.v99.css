@@ -596,3 +596,9 @@ a[class*="VIpgJd"],img[src*="googlelogo"],a.goog-logo-link,#goog-gt-tt,.goog-te-
 
 /* translated text inside the bar must stay visible: only Google's own attribution link and logo are hidden */
 #navbar font{display:inline!important;visibility:visible!important;opacity:1!important;width:auto!important;height:auto!important;overflow:visible!important;pointer-events:auto!important}
+
+/* nav order: logo (home) first at the left end, then the labels and pills, equal space between every neighbour */
+#navbar .nav-links{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:20px!important;padding-right:72px!important;box-sizing:border-box!important}
+#navbar .nav-links .nav-half-left,#navbar .nav-links .nav-half-right,#navbar .nav-links .nav-grp-left,#navbar .nav-links .nav-grp-right{display:contents!important}
+#navbar .nav-links>li.nav-logo-item{order:-1!important;margin:0!important;position:static!important;transform:none!important}
+#navbar .nav-links>li.nav-logo-item::before,#navbar .nav-links>li.nav-logo-item::after{content:none!important;display:none!important}
