@@ -756,3 +756,6 @@ a[class*="VIpgJd"],img[src*="googlelogo"],a.goog-logo-link,#goog-gt-tt,.goog-te-
 
 /* the logo's visible edge sits on the same gap as every other pair */
 #navbar ul.nav-links .nav-logo-item:not(#zz){margin-right:0!important;margin-left:0!important}
+
+/* left inset and reserved globe area used by the nav fit */
+#navbar ul.nav-links:not(#zz):not(#zz){padding-left:14px!important;padding-right:92px!important}
