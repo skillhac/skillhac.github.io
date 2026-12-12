@@ -78,14 +78,11 @@
   var h=window.innerHeight||900,target=Math.round(h*0.9-s.getBoundingClientRect().height);
   if(s._skA){try{s._skA.cancel();}catch(e){}}
   s.style.transform='translateY(0px)';
-  var ez='cubic-bezier(.22,1,.36,1)',de='cubic-bezier(.4,0,.6,1)';
+  var de='cubic-bezier(.4,0,.6,1)';
   try{
    s._skA=s.animate([
     {opacity:0,transform:'translateY(0px) rotate(-20deg)',easing:de,offset:0},
-    {opacity:1,offset:0.02},
-    {transform:'translateY('+target+'px) rotate(0deg)',easing:ez,offset:0.875},
-    {transform:'translateY('+(target+14)+'px) rotate(5deg)',easing:ez,offset:0.905},
-    {transform:'translateY('+(target-8)+'px) rotate(-3deg)',easing:ez,offset:0.95},
+    {opacity:1,offset:0.03},
     {opacity:1,transform:'translateY('+target+'px) rotate(0deg)',offset:1}
    ],{duration:8000,delay:100,fill:'both'});
    s._skA.onfinish=function(){try{s._skA.cancel();}catch(e){}s.style.transform='translateY('+target+'px)';};
