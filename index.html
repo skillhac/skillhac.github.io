@@ -347,7 +347,7 @@ setTimeout(function(){clearInterval(fast);setInterval(run,3000)},12000);
   }
   function set(open){
     var b=build();
-    box.className='partner-total'+(open?' is-open':'');
+    box.className='partner-total'+(open?' is-open':'');box.style.backgroundColor=open?'#f5c400':'';box.setAttribute('data-open',open?'1':'0');
     b.style.display=open?'':'none';
     btn.setAttribute('aria-expanded',open?'true':'false');
   }
