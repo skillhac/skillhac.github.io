@@ -227,4 +227,42 @@ setTimeout(function(){clearInterval(fast);setInterval(run,3000)},12000);
   setInterval(fit,8000);
 })();
 </script>
-</body></html>
+<script>(function(){
+  /* Stopgap controls for the React layer while the source port is pending.
+     Delete this whole block when the rebuilt source is deployed. */
+  function hydrated(){try{return Object.keys(document.body||{}).some(function(k){return k.indexOf('__react')===0;});}catch(e){return false;}}
+  function run(){
+    if(hydrated())return;
+    var ham=document.querySelector('.hamburger'),panel=document.getElementById('navMobile');
+    if(ham&&panel&&!ham._skCtl){ham._skCtl=1;ham.addEventListener('click',function(){var o=panel.classList.toggle('open');ham.setAttribute('aria-expanded',o?'true':'false');});}
+    [].forEach.call(document.querySelectorAll('.ladder-head-btn'),function(btn){
+      if(btn._skCtl)return;btn._skCtl=1;
+      btn.addEventListener('click',function(){var c=btn.closest('.ladder-card');if(!c)return;var o=c.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');});
+    });
+    [].forEach.call(document.querySelectorAll('.partner-chip'),function(ch){
+      if(ch._skCtl)return;ch._skCtl=1;
+      ch.addEventListener('click',function(){ch.classList.toggle('is-open');});
+    });
+    [].forEach.call(document.querySelectorAll('.witness-box'),function(bx){
+      if(bx._skCtl)return;bx._skCtl=1;
+      bx.addEventListener('click',function(){bx.classList.toggle('witness-box-open');});
+    });
+    var yb=document.querySelectorAll('.news-year');
+    if(yb.length){
+      var groups=document.querySelectorAll('.news-year-group');
+      [].forEach.call(yb,function(b){
+        if(b._skCtl)return;b._skCtl=1;
+        b.addEventListener('click',function(){
+          var y=(b.textContent||'').trim(),on=b.getAttribute('aria-pressed')==='true';
+          [].forEach.call(yb,function(x){x.setAttribute('aria-pressed','false');x.classList.remove('active');});
+          if(on){[].forEach.call(groups,function(g){g.style.display='';});return;}
+          b.setAttribute('aria-pressed','true');b.classList.add('active');
+          [].forEach.call(groups,function(g){var h=g.querySelector('.news-year-big');g.style.display=(h&&h.textContent.trim()===y)?'':'none';});
+        });
+      });
+    }
+  }
+  if(document.readyState!=='loading')run();else document.addEventListener('DOMContentLoaded',run);
+  setTimeout(run,1200);
+})();
+</script></body></html>
