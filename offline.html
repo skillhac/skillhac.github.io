@@ -101,7 +101,7 @@ setTimeout(function(){clearInterval(fast);setInterval(run,3000)},12000);
       r.style.setProperty('gap',gap+'px','important');
       r.style.setProperty('padding-left',INSET+'px','important');
       r.style.setProperty('padding-right',RESERVE+'px','important');
-      while(g<60){var s=span();if(s.maxR<=limitR&&s.minL>=limitL)break;if(gap<=MIN_GAP)break;gap--;r.style.setProperty('gap',gap+'px','important');g++;}
+      r.style.setProperty('gap',BASE_GAP+'px','important');
       g=0;
       while(g<240){
         var s2=span();
