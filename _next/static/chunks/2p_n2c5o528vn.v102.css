@@ -612,3 +612,7 @@ a[class*="VIpgJd"],img[src*="googlelogo"],a.goog-logo-link,#goog-gt-tt,.goog-te-
 #navbar ul.nav-links{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:flex-start!important;box-sizing:border-box!important;gap:22px!important;padding-left:18px!important;padding-right:86px!important}
 #navbar ul.nav-links>li.nav-grp,#navbar ul.nav-links>li.nav-half-left,#navbar ul.nav-links>li.nav-half-right,#navbar ul.nav-links>div.nav-grp-left,#navbar ul.nav-links>div.nav-grp-right{display:contents!important}
 #navbar .nav-links .nav-hit,#navbar .nav-links .btn-fund{width:auto!important;max-width:none!important;min-width:0!important;overflow:visible!important;text-overflow:clip!important;white-space:nowrap!important}
+
+/* the row is exactly the bar's content box, starts at the left inset, and can never exceed it */
+#navbar ul.nav-links{width:100%!important;max-width:100%!important;justify-content:flex-start!important;overflow:visible!important}
+#navbar .nav-inner{justify-content:flex-start!important}

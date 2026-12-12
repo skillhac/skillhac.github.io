@@ -79,7 +79,7 @@ setTimeout(function(){clearInterval(fast);setInterval(run,3000)},12000);
 })();</script>
 <script data-nav-shrink="1">
 (function(){
-  var INSET=18,RESERVE=86,BASE_GAP=22,MIN_GAP=8,MIN_FS=8;
+  var INSET=18,RESERVE=86,BASE_GAP=22,MIN_GAP=6,MIN_FS=7;
   function bar(){return document.querySelector('.nav-inner');}
   function row(){var b=bar();return b?b.querySelector('.nav-links'):null;}
   function list(r){return [].slice.call(r.querySelectorAll('.nav-logo-item,.nav-hit,.btn-fund')).filter(function(e){return !e.closest('.lang-pill')&&e.getBoundingClientRect().width>0;});}
