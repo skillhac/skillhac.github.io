@@ -602,3 +602,8 @@ a[class*="VIpgJd"],img[src*="googlelogo"],a.goog-logo-link,#goog-gt-tt,.goog-te-
 #navbar .nav-links .nav-half-left,#navbar .nav-links .nav-half-right,#navbar .nav-links .nav-grp-left,#navbar .nav-links .nav-grp-right{display:contents!important}
 #navbar .nav-links>li.nav-logo-item{order:-1!important;margin:0!important;position:static!important;transform:none!important}
 #navbar .nav-links>li.nav-logo-item::before,#navbar .nav-links>li.nav-logo-item::after{content:none!important;display:none!important}
+
+/* logo first at the left end; every neighbour separated by the same space; globe pinned right */
+#navbar ul.nav-links>li.nav-grp,#navbar ul.nav-links>li.nav-half-left,#navbar ul.nav-links>li.nav-half-right,#navbar ul.nav-links>div.nav-grp-left,#navbar ul.nav-links>div.nav-grp-right{display:contents!important}
+#navbar ul.nav-links{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:22px!important;padding-right:72px!important;box-sizing:border-box!important}
+#navbar ul.nav-links>li.nav-logo-item{order:-1!important;margin:0!important;position:static!important;transform:none!important;left:auto!important;top:auto!important}
