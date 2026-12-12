@@ -648,7 +648,3 @@ a[class*="VIpgJd"],img[src*="googlelogo"],a.goog-logo-link,#goog-gt-tt,.goog-te-
 
 /* left inset and reserved globe area used by the nav fit */
 #navbar ul.nav-links:not(#zz):not(#zz){padding-left:14px!important;padding-right:92px!important}
-
-/* fix-20261212-nav-gaps: one identical gap for every space in the bar */
-#navbar .nav-inner:not(#zz):not(#zz){gap:32px!important;padding-left:32px!important;padding-right:32px!important;justify-content:flex-start!important}
-#navbar .nav-inner .lang-pill:not(#zz):not(#zz){position:static!important;right:auto!important;left:auto!important;top:auto!important;bottom:auto!important;transform:none!important;margin:0!important;flex:0 0 52px!important;width:52px!important;min-width:52px!important;max-width:52px!important;z-index:auto!important}
