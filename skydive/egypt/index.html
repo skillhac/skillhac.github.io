@@ -292,6 +292,12 @@ setTimeout(function(){clearInterval(fast);setInterval(run,3000)},12000);
       });
     }
 
+    /* Keep the nav labels out of translation so the bar never resizes when the language changes. */
+    (function(){
+      [].forEach.call(document.querySelectorAll('nav .nav-hit, nav .nav-act, nav a, .float-cluster a, .float-cluster button'),function(el){
+        el.classList.add('notranslate');el.setAttribute('translate','no');
+      });
+    })();
     /* Mobile language control: a phone must be able to change language, and get back to English. */
     (function(){
       var panel=document.getElementById('navMobile');if(!panel)return;
