@@ -33,7 +33,7 @@
  function playable(){var vs=[].slice.call(document.querySelectorAll("video"));if(!vs.length)return true;return vs.every(function(v){return v.readyState>=3;});}
  function fmt(n){return Math.round(n).toLocaleString("en-US");}
  function info(v){var cur=(v.currentSrc||v.src||"");var m=cur.match(/\/videos\/([a-z0-9]+(?:-[a-z0-9]+)*?)(-\d+)?\.mp4/);if(!m)return null;var q=cur.match(/-(\d+)\.mp4/);return {base:m[1],rend:q?q[1]:"1080",url:cur};}
- function swap(v,tgt){var i=info(v);if(!i||i.rend===tgt)return false;var t=v.currentTime;v.src="/videos/"+i.base+"-"+tgt+".mp4";v.addEventListener("loadedmetadata",function(){try{v.currentTime=t}catch(e){}var q=v.play();if(q&&q.catch)q.catch(function(){})},{once:true});v.addEventListener("canplay",function(){var q=v.play();if(q&&q.catch)q.catch(function(){})},{once:true});return true;}
+ function swap(v,tgt){var i=info(v);if(!i||i.rend===tgt)return false;var t=v.currentTime;v.src="/videos/"+i.base+(tgt==="1080"?".mp4":"-"+tgt+".mp4");v.addEventListener("loadedmetadata",function(){try{v.currentTime=t}catch(e){}var q=v.play();if(q&&q.catch)q.catch(function(){})},{once:true});v.addEventListener("canplay",function(){var q=v.play();if(q&&q.catch)q.catch(function(){})},{once:true});return true;}
  function climb(){[].slice.call(document.querySelectorAll("video")).forEach(function(v){if(v.paused&&!document.hidden){var q=v.play();if(q&&q.catch)q.catch(function(){});}});
   var tgt=best();var ti=N.indexOf(tgt);
   [].slice.call(document.querySelectorAll("video")).forEach(function(v){
