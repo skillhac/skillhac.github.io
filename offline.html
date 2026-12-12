@@ -255,7 +255,7 @@ setTimeout(function(){clearInterval(fast);setInterval(run,3000)},12000);
         var c=btn.closest('.ladder-card');if(!c)return;
         var o=c.classList.toggle('active');
         btn.setAttribute('aria-expanded',o?'true':'false');
-        if(!o)c.setAttribute('data-lad','shut');
+        c.setAttribute('data-lad',o?'full':'shut');
       });
     });
     [].forEach.call(document.querySelectorAll('.ladder-more'),function(mo){
@@ -276,6 +276,42 @@ setTimeout(function(){clearInterval(fast);setInterval(run,3000)},12000);
       if(bx._skCtl)return;bx._skCtl=1;
       bx.addEventListener('click',function(){bx.classList.toggle('witness-box-open');});
     });
+    /* Ladder: hover expands one card at a time, tap does the same on touch. */
+    var grid=document.querySelector('.ladder-grid');
+    if(grid&&!grid._skLad){
+      grid._skLad=1;
+      var cards=[].slice.call(grid.querySelectorAll('.ladder-card'));
+      cards.forEach(function(c){
+        if(!c.getAttribute('data-lad'))c.setAttribute('data-lad','shut');
+        var hb=c.querySelector('.ladder-head-btn');
+        c.addEventListener('mouseenter',function(){
+          cards.forEach(function(o){if(o!==c){o.classList.remove('active');o.setAttribute('data-lad','shut');var oh=o.querySelector('.ladder-head-btn');if(oh)oh.setAttribute('aria-expanded','false');}});
+          c.classList.add('active');c.setAttribute('data-lad','full');
+          if(hb)hb.setAttribute('aria-expanded','true');
+        });
+      });
+      grid.addEventListener('mouseleave',function(){
+        cards.forEach(function(o){o.classList.remove('active');o.setAttribute('data-lad','shut');var oh=o.querySelector('.ladder-head-btn');if(oh)oh.setAttribute('aria-expanded','false');});
+      });
+    }
+    /* Partner rail: continuous marquee at every width, no jump at the wrap. */
+    (function(){
+      var tr=document.querySelector('.partner-track');
+      if(!tr||tr._skMarq)return;tr._skMarq=1;
+      var off=0,last=0,speed=26;
+      function half(){return tr.scrollWidth/2;}
+      function step(t){
+        if(!last)last=t;
+        var dt=Math.min(64,t-last);last=t;
+        off-=speed*dt/1000;
+        var h=half();
+        if(h>0&&-off>=h)off+=h;
+        tr.style.transform='translateX('+off+'px)';
+        requestAnimationFrame(step);
+      }
+      tr.style.animation='none';
+      requestAnimationFrame(step);
+    })();
     var yb=document.querySelectorAll('.news-year');
     if(yb.length){
       var groups=document.querySelectorAll('.news-year-group');
@@ -294,5 +330,5 @@ setTimeout(function(){clearInterval(fast);setInterval(run,3000)},12000);
   if(document.readyState!=='loading')run();else document.addEventListener('DOMContentLoaded',run);
   setTimeout(run,1200);
 })();
-</script></body>
+</script><style id="sk-stopgap-css">.ladder-card .ladder-more:not(#zz){font-size:.85rem!important}.partner-track{animation:none!important}</style></body>
 <div id="google_translate_element" style="position:absolute;left:-9999px;height:0;overflow:hidden" aria-hidden="true"></div><script>window.googleTranslateElementInit=function(){if(window.google&&google.translate){new google.translate.TranslateElement({pageLanguage:"en",autoDisplay:false},"google_translate_element")}};</script><script>(function(){function applyLang(code){try{document.documentElement.lang=code;}catch(e){}try{document.cookie="googtrans=/en/"+code+";path=/";document.cookie="googtrans=/en/"+code+";path=/;domain="+location.hostname;}catch(e){}var n=0,t=setInterval(function(){n++;var c=document.querySelector(".goog-te-combo");if(c){c.value=code;c.dispatchEvent(new Event("change"));clearInterval(t);}if(n>60)clearInterval(t);},100);}window.__loadTranslate=function(code){window.__langCode=code||window.__langCode||"";if(window.__tlLoaded){if(window.__langCode)applyLang(window.__langCode);return;}window.__tlLoaded=1;var s=document.createElement("script");s.src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";s.async=true;s.onload=function(){if(window.__langCode)applyLang(window.__langCode);};document.head.appendChild(s);};function fromEvent(e){var t=e.target;if(!t||!t.closest||!t.closest(".lang-pill"))return;var sel=t.tagName==="SELECT"?t:t.closest(".lang-pill").querySelector("select");if(sel&&sel.value&&sel.value!=="en")window.__loadTranslate(sel.value);}document.addEventListener("change",fromEvent,true);document.addEventListener("click",function(e){var t=e.target;if(t&&t.closest&&t.closest(".lang-pill"))setTimeout(function(){var sel=document.querySelector(".lang-pill select");if(sel&&sel.value&&sel.value!=="en")window.__loadTranslate(sel.value);},50);},true);if("requestIdleCallback" in window){requestIdleCallback(function(){setTimeout(function(){window.__loadTranslate("");},800);},{timeout:5000});}else{window.addEventListener("load",function(){setTimeout(function(){window.__loadTranslate("");},800);});}})();</script></html>
