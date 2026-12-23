@@ -1,28 +1,43 @@
-2:"$Sreact.fragment"
-3:"/_next/static/chunks/0c5jpqzba_pnh.js"
-4:"/_next/static/chunks/0gpx-2rlp-5-1.js"
-5:I[39756,["$3","$4"],"default"]
-6:I[37457,["$3","$4"],"default"]
-d:I[97367,["$3","$4"],"OutletBoundary"]
-e:"$Sreact.suspense"
-11:"ViewportBoundary"
-12:I[97367,["$3","$4"],"$11"]
-13:"MetadataBoundary"
-14:I[97367,["$3","$4"],"$13"]
-15:I[27201,["$3","$4"],"IconMark"]
-8:X
-8:C
-9:X
-c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"style":{"minHeight":"70vh","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center","textAlign":"center","padding":"8rem 1.5rem 4rem","gap":"1rem"},"children":[["$","meta",null,{"httpEquiv":"refresh","content":"0; url=/skydive/united-arab-emirates/"}],["$","p",null,{"className":"hero-handwritten","style":{"fontSize":"clamp(2.4rem, 7vw, 4rem)","lineHeight":1.1},"children":"UAE is the United Arab Emirates"}],["$","p",null,{"style":{"maxWidth":"34rem"},"children":"Taking you to the United Arab Emirates page."}],["$","a",null,{"href":"/skydive/united-arab-emirates/","className":"btn-fund","style":{"marginTop":"1rem"},"children":"Skydiving in the United Arab Emirates"}]]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$9"}}]]
-a:[["children",{"s":"uae","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
-1:[["children",{"s":"skydive","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Skydiving in UAE | Skillhac"}],["$","meta","1",{"name":"description","content":"UAE is the United Arab Emirates here. This page sends you to the United Arab Emirates page."}],["$","link","2",{"rel":"canonical","href":"https://skillhac.com/skydive/united-arab-emirates/"}],["$","meta","3",{"property":"og:title","content":"Syam Kumar S S | Para Skydiver from India"}],["$","meta","4",{"property":"og:description","content":"Skydiver and paraglider who flies without a prosthetic limb. Building a leg for a wingsuit flight toward the edge of space."}],["$","meta","5",{"property":"og:url","content":"https://skillhac.com/"}],["$","meta","6",{"property":"og:site_name","content":"Syam Kumar S S"}],["$","meta","7",{"property":"og:image","content":"https://skillhac.com/images/highlight-image.png"}],["$","meta","8",{"property":"og:image:width","content":"713"}],["$","meta","9",{"property":"og:image:height","content":"889"}],["$","meta","10",{"property":"og:image:alt","content":"Syam Kumar S S, a para skydiver from India"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Syam Kumar S S | Para Skydiver from India"}],["$","meta","14",{"name":"twitter:description","content":"Skydiver and paraglider who flies without a prosthetic limb. Building a leg for a wingsuit flight toward the edge of space."}],["$","meta","15",{"name":"twitter:image","content":"https://skillhac.com/images/highlight-image.png"}],["$","link","16",{"rel":"icon","href":"/favicon-16.png","sizes":"16x16","type":"image/png"}],["$","link","17",{"rel":"icon","href":"/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","18",{"rel":"icon","href":"/favicon-48.png","sizes":"48x48","type":"image/png"}],["$","link","19",{"rel":"icon","href":"/favicon-96.png","sizes":"96x96","type":"image/png"}],["$","link","20",{"rel":"icon","href":"/favicon-144.png","sizes":"144x144","type":"image/png"}],["$","link","21",{"rel":"icon","href":"/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","22",{"rel":"icon","href":"/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180","type":"image/png"}],["$","$L15","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$9"}},"a":"$@17","u":"$@18","b":"PmAnlxL0yrFIE3-Fh7J__"}
-f:null
-18:true
-9:300
-9:C
-17:0
-b:"$undefined"
-7:"$undefined"
-16:"$undefined"
-10:"$undefined"
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0c5jpqzba_pnh.js"
+3:"/_next/static/chunks/0gpx-2rlp-5-1.js"
+4:I[65199,["$2","$3"],"default"]
+5:I[42696,["$2","$3"],"default"]
+6:I[90468,["$2","$3"],"default"]
+7:I[50949,["$2","$3"],"default"]
+8:I[39756,["$2","$3"],"default"]
+9:I[37457,["$2","$3"],"default"]
+:HL["/_next/static/chunks/2p_n2c5o528vn.css","style"]
+:HL["/_next/static/chunks/2cnt1c6xu9jpr.css","style"]
+e:X
+12:X
+12:C
+16:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L17","p":"$@18","v":null,"s":"$e"}}]]
+13:[["children",{"s":"uae","h":96,"d":{"r":"$L14","p":"$@15","v":"$12","s":"$e"},"c":"$Q16"}]]
+f:[["children",{"s":"skydive","h":96,"d":{"r":"$L10","p":"$@11","v":"$12","s":"$e"},"c":"$Q13"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2p_n2c5o528vn.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2cnt1c6xu9jpr.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0c5jpqzba_pnh.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0gpx-2rlp-5-1.js","async":true}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","children":["$","body",null,{"className":"QKI-GW_variable Ik0ZDa_variable jasrLG_variable","children":[["$","meta",null,{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta",null,{"httpEquiv":"Content-Security-Policy","content":"default-src 'self'; script-src 'self' 'unsafe-inline' https://translate.google.com https://translate.googleapis.com https://translate-pa.googleapis.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://www.gstatic.com https://translate.googleapis.com https://fonts.googleapis.com; img-src 'self' https: data:; font-src 'self' https://fonts.gstatic.com; media-src 'self' blob:; connect-src 'self' https://translate.googleapis.com  https://translate-pa.googleapis.com https://translate.google.com https://public.api.bsky.app https://api.web3forms.com https://nominatim.openstreetmap.org https://photon.komoot.io; frame-src 'self' https://translate.google.com https://www.youtube.com https://www.youtube-nocookie.com; form-action 'self' https://api.web3forms.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"name\":\"Syam Kumar S S\",\"alternateName\":\"Syam Kumar\",\"description\":\"Skydiver and paraglider who flies without a prosthetic limb. Building a leg for a wingsuit flight toward the edge of space.\",\"url\":\"https://skillhac.com\",\"image\":\"https://skillhac.com/images/highlight-image.png\",\"jobTitle\":\"Para Skydiver\",\"nationality\":\"Indian\",\"sameAs\":[\"https://www.youtube.com/@skillhac\",\"https://www.instagram.com/skillhac/\",\"https://www.linkedin.com/in/syam-kumar-s-s-016279266\",\"https://tedxkanke.com/events/anEraofAI.html\",\"https://www.theweek.in/health/cover/2024/07/27/youngest-person-to-skydive-solo-with-a-prosthetic-leg-syamkumar-s-s.html\",\"https://www.newindianexpress.com/cities/kochi/2025/Jan/17/skys-the-limit-2\",\"https://www.onmanorama.com/lifestyle/health/2024/08/01/syam-kumar-sky-diving-record-physical-disabilities.html\",\"https://www.mathrubhumi.com/lifestyle/features/shyam-kumar-inspiring-journey-disability-adventure-g50m5uiz\"]}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(window.top!==window.self){var h=function(){var s=document.createElement(\"style\");s.textContent=\"html{display:none!important}\";document.head.appendChild(s)};h();window.top.location.replace(window.self.location.href)}}catch(e){var s=document.createElement(\"style\");s.textContent=\"html{display:none!important}\";document.head.appendChild(s)}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"setTimeout(function(){if(window.__hyd)return;var l=document.getElementById(\"loader\");if(l)l.style.display=\"none\";document.body.style.overflow=\"\"},Math.max(0,29000-Math.round(performance.now())));"}}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[["$","main",null,{"style":{"minHeight":"80vh","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center","textAlign":"center","padding":"8rem 1.5rem 4rem","gap":"1rem"},"children":["$La","$Lb","$Lc"]}],[]]}]]}]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":"$L19","p":"$@1a","v":null,"s":"$e"}},"a":"$@1b","u":"$@1c","b":"rcQfjj9frF_6KESG51s2h"}
+1d:I[22016,["$2","$3"],""]
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+1f:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[97367,["$2","$3"],"$21"]
+23:"MetadataBoundary"
+24:I[97367,["$2","$3"],"$23"]
+25:I[27201,["$2","$3"],"IconMark"]
+a:["$","p",null,{"className":"hero-handwritten","style":{"fontSize":"clamp(3rem, 10vw, 6rem)","lineHeight":1},"children":"Lost in the sky"}]
+b:["$","p",null,{"style":{"maxWidth":"34rem"},"children":"This page drifted off course. The rest of the journey is still on track."}]
+c:["$","$L1d",null,{"href":"/","className":"btn-fund","style":{"marginTop":"1rem"},"children":"Back to home"}]
+10:["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}]
+14:["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}]
+17:["$","$1","c",{"children":[["$","main",null,{"style":{"minHeight":"70vh","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center","textAlign":"center","padding":"8rem 1.5rem 4rem","gap":"1rem"},"children":[["$","meta",null,{"httpEquiv":"refresh","content":"0; url=/skydive/united-arab-emirates/"}],["$","p",null,{"className":"hero-handwritten","style":{"fontSize":"clamp(2.4rem, 7vw, 4rem)","lineHeight":1.1},"children":"UAE is the United Arab Emirates"}],["$","p",null,{"style":{"maxWidth":"34rem"},"children":"Taking you to the United Arab Emirates page."}],["$","a",null,{"href":"/skydive/united-arab-emirates/","className":"btn-fund","style":{"marginTop":"1rem"},"children":"Skydiving in the United Arab Emirates"}]]}],null,["$","$L1e",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]]}]
+19:["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Skydiving in UAE | Skillhac"}],["$","meta","1",{"name":"description","content":"UAE is the United Arab Emirates here. This page sends you to the United Arab Emirates page."}],["$","link","2",{"rel":"canonical","href":"https://skillhac.com/skydive/united-arab-emirates/"}],["$","meta","3",{"property":"og:title","content":"Syam Kumar S S | Para Skydiver from India"}],["$","meta","4",{"property":"og:description","content":"Skydiver and paraglider who flies without a prosthetic limb. Building a leg for a wingsuit flight toward the edge of space."}],["$","meta","5",{"property":"og:url","content":"https://skillhac.com/"}],["$","meta","6",{"property":"og:site_name","content":"Syam Kumar S S"}],["$","meta","7",{"property":"og:image","content":"https://skillhac.com/images/highlight-image.png"}],["$","meta","8",{"property":"og:image:width","content":"713"}],["$","meta","9",{"property":"og:image:height","content":"889"}],["$","meta","10",{"property":"og:image:alt","content":"Syam Kumar S S, a para skydiver from India"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Syam Kumar S S | Para Skydiver from India"}],["$","meta","14",{"name":"twitter:description","content":"Skydiver and paraglider who flies without a prosthetic limb. Building a leg for a wingsuit flight toward the edge of space."}],["$","meta","15",{"name":"twitter:image","content":"https://skillhac.com/images/highlight-image.png"}],["$","link","16",{"rel":"icon","href":"/favicon-16.png","sizes":"16x16","type":"image/png"}],["$","link","17",{"rel":"icon","href":"/favicon-32.png","sizes":"32x32","type":"image/png"}],["$","link","18",{"rel":"icon","href":"/favicon-48.png","sizes":"48x48","type":"image/png"}],["$","link","19",{"rel":"icon","href":"/favicon-96.png","sizes":"96x96","type":"image/png"}],["$","link","20",{"rel":"icon","href":"/favicon-144.png","sizes":"144x144","type":"image/png"}],["$","link","21",{"rel":"icon","href":"/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","22",{"rel":"icon","href":"/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180","type":"image/png"}],["$","$L25","24",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+20:null
+1c:true
+e:300
+e:C
+1b:0
+15:"$undefined"
+11:"$undefined"
+1a:"$undefined"
+18:"$undefined"
+d:"$undefined"
