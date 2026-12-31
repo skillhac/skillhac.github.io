@@ -6,4 +6,4 @@
 :HL["/_next/static/chunks/0n8kzvw2z_6as.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"paragliding","h":96,"c":"$Q2"}]]
-0:{"b":"6z9-PQ1XZDHZLJCMI26Yg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"cT72Vi2toKiSz70hR2OFY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
